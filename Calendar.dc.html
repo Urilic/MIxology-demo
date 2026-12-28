@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<title>New York Mixology — Calendar</title>
+<script src="./dc-runtime.js"></script>
+<script src="assets/lenis.min.js"></script>
+<link rel="stylesheet" href="./theme.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800;900&amp;family=Azeret+Mono:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#160B0B}
+html.lenis,html.lenis body{height:auto}.lenis:not(.lenis-autoToggle).lenis-stopped{overflow:clip}.lenis [data-lenis-prevent],.lenis [data-lenis-prevent-horizontal]{overscroll-behavior:contain}.lenis.lenis-smooth iframe{pointer-events:none}
+a{color:#F3EDE3}a:hover{color:#E8C98A}
+html,body,*{cursor:url(assets/cursor-shaker.png) 12 10,auto}
+a,a *,button,button *,summary,label,select,[role=button]{cursor:url(assets/cursor-shaker-pour.png) 7 16,pointer!important}
+input,textarea{cursor:text!important}
+.mnav{display:none;position:relative}
+.mnav>summary{list-style:none;cursor:pointer;border:1px solid #F3EDE3;padding:10px 16px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;gap:10px}
+.mnav>summary::-webkit-details-marker{display:none}
+.mnav[open]>summary{background:#F3EDE3;color:#160B0B}
+.mnav>div{position:absolute;right:0;top:calc(100% + 8px);z-index:60;width:min(300px,86vw);background:#160B0B;border:1px solid #4A2723;padding:12px 0;display:flex;flex-direction:column}
+.mnav>div a{text-decoration:none;padding:14px 20px;font-size:15px;letter-spacing:.14em;text-transform:uppercase}
+@media (max-width:1100px){
+ nav[aria-label="Main"]{gap:18px!important}
+ [style*="padding"][style*=" 48px"]{padding-left:32px!important;padding-right:32px!important}
+ [style*="margin: 0px -48px"]{margin-left:-32px!important;margin-right:-32px!important}
+}
+@media (max-width:900px){
+ .mnav{display:block}
+ nav[aria-label="Main"]>a:not(:last-child){display:none!important}
+ header{align-items:center!important}
+ header img[alt="Mixology New York"]{height:60px!important}
+}
+@media (max-width:640px){
+ [style*="padding"][style*=" 48px"]{padding-left:20px!important;padding-right:20px!important}
+ [style*="margin: 0px -48px"]{margin-left:-20px!important;margin-right:-20px!important}
+ nav[aria-label="Main"]>a:last-child{padding:10px 14px!important;font-size:13px}
+ [style*="min-height: 120px; padding: 10px"]{min-height:88px!important;padding:6px!important}
+ [style*="min-height: 120px; padding: 10px"] span{font-size:10px!important}
+ [style*="min-width: 640px"]{min-width:560px!important}
+ aside{padding:24px!important}
+ .marq{font-size:36px!important}
+ [style*="font-size: 56px; line-height: 1; white-space: nowrap"]{font-size:36px!important}
+ img[alt="Mixology New York"][style*="height: 200px"]{height:110px!important}
+ img[style*="height: 120px"][style*="opacity: 0.35"]{height:70px!important}
+ footer [style*="font-size: 17px"]{font-size:14px!important}
+ [style*="padding: 140px 48px"]{padding-top:80px!important;padding-bottom:80px!important}
+}
+
+@keyframes nym-rise{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:none}}
+@keyframes nym-zoom{from{transform:scale(1.18)}to{transform:scale(1)}}
+@keyframes nym-marq{to{transform:translateX(-50%)}}
+.reveal{animation:nym-rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+.zoom{animation:nym-zoom linear both;animation-timeline:view();animation-range:entry 0% exit 0%}
+.marq{animation:nym-marq 38s linear infinite}
+@supports not (animation-timeline:view()){.reveal,.zoom{animation:none}}
+@media (prefers-reduced-motion:reduce){.reveal,.zoom,.marq{animation:none}}
+</style>
+</helmet>
+<div style="background: #160B0B; color: #F3EDE3; font-family: 'Azeret Mono', ui-monospace, monospace; font-size: 15px; line-height: 1.5">
+<div style="padding: 28px 48px 0"><div style="display: flex; flex-direction: column; gap: 20px">
+<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 24px; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase">
+<a href="Main.dc.html" aria-label="New York Mixology home" style="display: block"><img src="assets/logo-cream.png" alt="Mixology New York" style="height: 84px; width: auto; display: block"></a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px">
+<details class="mnav"><summary aria-label="Menu">Menu <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7h18M3 12h18M3 17h18"></path></svg></summary><div><a href="Main.dc.html">Home</a><a href="Story.dc.html">Story</a><a href="Classes.dc.html">Workshops</a><a href="Calendar.dc.html">Calendar</a><a href="Events.dc.html">Private Events</a></div></details>
+<a href="Story.dc.html" style="text-decoration: none">Story</a>
+<a href="Classes.dc.html" style="text-decoration: none">Workshops</a>
+<a href="Calendar.dc.html" aria-current="page" style="text-decoration: none; color: {{accent}}">Calendar</a>
+<a href="Events.dc.html" style="text-decoration: none">Private Events</a>
+<a href="Calendar.dc.html" style="text-decoration: none; border: 1px solid #F3EDE3; padding: 10px 20px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Book a workshop</a>
+</nav>
+</header>
+<a href="Calendar.dc.html" style="display: block; margin: 0 -48px; overflow: hidden; background: {{accent}}; color: #160B0B; text-decoration: none; padding: 11px 0"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Next up: New Year’s Eve Speakeasy Night, Thursday December 31, 9 PM to 1 AM. Get tickets.</span><div class="marq" aria-hidden="true" style="display: flex; width: max-content; gap: 40px; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; animation-duration: 32s"><span>✦ Next up: New Year’s Eve Speakeasy Night</span><span>Thu · Dec 31 · 9 PM – 1 AM</span><span>Limited seats</span><span>Get tickets →</span><span>✦ Next up: New Year’s Eve Speakeasy Night</span><span>Thu · Dec 31 · 9 PM – 1 AM</span><span>Limited seats</span><span>Get tickets →</span><span>✦ Next up: New Year’s Eve Speakeasy Night</span><span>Thu · Dec 31 · 9 PM – 1 AM</span><span>Limited seats</span><span>Get tickets →</span><span>✦ Next up: New Year’s Eve Speakeasy Night</span><span>Thu · Dec 31 · 9 PM – 1 AM</span><span>Limited seats</span><span>Get tickets →</span></div></a>
+</div></div>
+
+<section style="padding: 72px 48px 80px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<h2 style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(40px, 5vw, 72px); line-height: 1; ">CALENDAR</h2>
+<div role="group" aria-label="Filter programs" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{filters}}" as="f" hint-placeholder-count="5">
+<button type="button" aria-pressed="{{f.pressed}}" onClick="{{f.pick}}" style="display: inline-flex; align-items: center; gap: 10px; background: {{f.bg}}; color: {{f.fg}}; border: 1px solid #F3EDE3; padding: 10px 18px; min-height: 44px; font: inherit; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: {{f.dot}}"></span>{{f.label}}</button>
+</sc-for>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<div style="flex: 999 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; justify-content: space-between; align-items: center">
+<button type="button" aria-label="Previous month" onClick="{{prev}}" disabled="{{prevDisabled}}" style="background: transparent; border: 1px solid #4A2723; color: #F3EDE3; width: 48px; height: 48px; font-size: 20px; cursor: pointer">←</button>
+<h3 aria-live="polite" style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 32px; letter-spacing: 0.08em">{{monthLabel}}</h3>
+<button type="button" aria-label="Next month" onClick="{{next}}" disabled="{{nextDisabled}}" style="background: transparent; border: 1px solid #4A2723; color: #F3EDE3; width: 48px; height: 48px; font-size: 20px; cursor: pointer">→</button>
+</div>
+<div style="overflow-x: auto">
+<div style="min-width: 640px; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 1px; background: #4A2723; border: 1px solid #4A2723">
+<sc-for list="{{weekdays}}" as="wd" hint-placeholder-count="7">
+<div style="background: #160B0B; padding: 12px; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #C2B2A6">{{wd}}</div>
+</sc-for>
+<sc-for list="{{cells}}" as="c" hint-placeholder-count="35">
+<button type="button" onClick="{{c.pick}}" disabled="{{c.blank}}" aria-label="{{c.aria}}" aria-pressed="{{c.selected}}" style="background: {{c.bg}}; color: #F3EDE3; border: 0; outline: {{c.ring}}; outline-offset: -2px; min-height: 120px; padding: 10px; display: flex; flex-direction: column; align-items: stretch; gap: 6px; font: inherit; text-align: left; cursor: pointer">
+<span style="font-size: 18px; opacity: {{c.dim}}">{{c.label}}</span>
+<sc-for list="{{c.events}}" as="e" hint-placeholder-count="1">
+<span style="background: {{e.color}}; color: #160B0B; font-size: 12px; line-height: 1.2; padding: 4px 6px; text-transform: uppercase; letter-spacing: 0.04em">{{e.short}}</span>
+</sc-for>
+</button>
+</sc-for>
+</div>
+</div>
+</div>
+
+<aside aria-live="polite" style="flex: 1 1 340px; border: 1px solid #4A2723; padding: 32px; display: flex; flex-direction: column; gap: 24px; box-sizing: border-box">
+<span style="font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: #C2B2A6">Selected date</span>
+<h3 style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 34px; line-height: 1.1; text-transform: uppercase">{{selLabel}}</h3>
+<sc-if value="{{noEvents}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; color: #C2B2A6">No sessions this day. Pick a highlighted date.</p>
+</sc-if>
+<sc-for list="{{selEvents}}" as="e" hint-placeholder-count="1">
+<div style="display: flex; flex-direction: column; gap: 12px; padding-top: 24px; border-top: 1px solid #4A2723">
+<span style="align-self: flex-start; background: {{e.color}}; color: #160B0B; font-size: 12px; padding: 4px 8px; letter-spacing: 0.08em; text-transform: uppercase">{{e.program}}</span>
+<strong style="font-weight: 500; font-size: 22px; text-transform: uppercase; line-height: 1.25">{{e.title}}</strong>
+<span style="color: #E3D8CC">{{e.detail}}</span>
+<span style="text-transform: uppercase; font-size: 15px; letter-spacing: 0.08em; color: #C2B2A6">{{e.time}}</span>
+<span style="align-self: flex-start; text-transform: uppercase; font-size: 14px; letter-spacing: 0.1em; border: 1px solid {{e.seatColor}}; color: {{e.seatColor}}; padding: 6px 10px">{{e.seats}}</span>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px">
+<a href="#" style="text-decoration: none; background: #F3EDE3; color: #160B0B; padding: 14px 20px; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase">{{e.cta}}</a>
+<sc-if value="{{e.hasDrop}}" hint-placeholder-val="{{ false }}">
+<a href="#" style="text-decoration: none; border: 1px solid #F3EDE3; padding: 14px 20px; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase">Drop in · $150 / workshop</a>
+</sc-if>
+</div>
+</div>
+</sc-for>
+</aside>
+</div>
+</div>
+</section>
+<div aria-hidden="true" style="overflow: hidden; padding: 28px 0; border-top: 1px solid #4A2723; border-bottom: 1px solid #4A2723">
+<div class="marq" style="display: flex; width: max-content; gap: 48px; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 56px; line-height: 1; white-space: nowrap; color: {{accent}}"><span>SATURDAYS</span><span>✕</span><span>SUNDAYS</span><span>✕</span><span>INTENSIVE</span><span>✕</span><span>SPECIAL WORKSHOPS</span><span>✕</span><span>MEMBER FRIDAYS</span><span>✕</span><span>SATURDAYS</span><span>✕</span><span>SUNDAYS</span><span>✕</span><span>INTENSIVE</span><span>✕</span><span>SPECIAL WORKSHOPS</span><span>✕</span><span>MEMBER FRIDAYS</span><span>✕</span></div>
+</div>
+<section aria-label="All programs" style="padding: 140px 48px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<h2 class="reveal" style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(40px, 5vw, 72px); line-height: 1; ">ALL PROGRAMS</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
+<sc-for list="{{programs}}" as="p" hint-placeholder-count="4">
+<article style="border-top: 6px solid {{p.color}}; background: #1F1110; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<span style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #C2B2A6">{{p.kicker}}</span>
+<h3 style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 28px; line-height: 1.1; text-transform: uppercase">{{p.name}}</h3>
+<p style="margin: 0; color: #E3D8CC">{{p.desc}}</p>
+<span style="text-transform: uppercase; font-size: 15px; letter-spacing: 0.06em; line-height: 1.6; white-space: pre-line">{{p.dates}}</span>
+<span style="text-transform: uppercase; font-size: 15px; color: #C2B2A6">{{p.time}}</span>
+<span style="font-size: 26px; text-transform: uppercase; margin-top: auto">{{p.price}}</span>
+<button type="button" onClick="{{p.show}}" style="align-self: flex-start; background: #F3EDE3; color: #160B0B; border: 0; padding: 14px 22px; min-height: 44px; font: inherit; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer">See on calendar</button>
+</article>
+</sc-for>
+</div>
+<p style="margin: 0; color: #C2B2A6; font-size: 15px">Times, seats left, special workshops and their prices are sample details for this mockup. Each session has 18 stations.</p>
+</div>
+</section>
+<footer style="padding: 80px 48px 40px; display: flex; flex-direction: column; gap: 64px; border-top: 1px solid #4A2723">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; text-transform: uppercase; font-size: 17px; line-height: 1.6">
+<div>66 West 39th Street<br>New York, NY<br>Steps from Bryant Park</div>
+<div>Call or text<br><a href="tel:2127688460">212.768.8460</a></div>
+<nav aria-label="Footer" style="display: flex; flex-direction: column"><a href="Story.dc.html">Story</a><a href="Classes.dc.html">Workshops</a><a href="Calendar.dc.html">Calendar</a><a href="Events.dc.html">Private events</a><a href="#">Gift cards</a></nav>
+<nav aria-label="Social" style="display: flex; flex-direction: column; text-align: right"><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">YouTube</a></nav>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px"><img src="assets/logo-cream.png" alt="Mixology New York" style="height: 200px; width: auto; display: block"><img src="assets/mark-cream.png" alt="" aria-hidden="true" style="height: 120px; width: auto; display: block; opacity: 0.35"></div>
+<p style="margin: 0; color: #C2B2A6; font-size: 14px">© 2001–2026 New York Mixology™ · Formerly New York Bartending School®</p>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#E8C98A","options":["#E8C98A","#D7E0A8","#E9A68C","#F3EDE3"]},"$preview":{"width":1440,"height":3400}}'>
+class Component extends DCLogic {
+  startLenis() {
+    try {
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (window.Lenis && !reduce) this.lenis = new window.Lenis({ autoRaf: true, anchors: true, lerp: 0.08 });
+    } catch (e) {}
+  }
+  componentDidMount() { this.startLenis(); }
+  componentWillUnmount() { if (this.lenis) this.lenis.destroy(); }
+  constructor(props) {
+    super(props);
+    this.state = { month: 0, sel: '2026-11-21', filter: 'all' };
+  }
+  data() {
+    const WS = ['Tools, Mechanics & Cocktails','Vodka, Gin & Tequila','Rum & the Sour Family','Sugarcane Continued','Whiskey Around the World','Whiskey Cocktails','Mixology Sensory Foundations','Garnish, Muddled & Tiki Classics','The Artisan Brew & Wine Essentials','The Grand Finale'];
+    const P = {
+      sat: { key: 'sat', name: 'Saturday Masterclass', color: '#E8C98A', kicker: 'Full lineup · 5 Saturdays', desc: 'All ten workshops, two each Saturday.', time: '1:00 – 6:00 PM', price: '$750 · or $150 / workshop' },
+      sun: { key: 'sun', name: 'Sunday Masterclass', color: '#F3EDE3', kicker: 'Full lineup · 5 Sundays', desc: 'All ten workshops, two each Sunday.', time: '1:00 – 6:00 PM', price: '$750 · or $150 / workshop' },
+      int: { key: 'int', name: 'One-Week Intensive', color: '#D98B6E', kicker: 'Full lineup · 7 days', desc: 'The complete masterclass in one week of mornings.', time: '9:00 AM – 12:30 PM daily', price: '$750' },
+      sp: { key: 'sp', name: 'Special Workshops', color: '#B9A6E3', kicker: 'Holidays & limited themes', desc: 'One-night workshops built around a season, a holiday or a single theme.', time: 'Evenings', price: 'From $85' },
+      mem: { key: 'mem', name: 'Member Fridays', color: '#9CC5B4', kicker: 'Graduates only · Every Friday', desc: 'Certified graduates mix with our premium spirits and ingredients at member rates — and bring friends to hang out.', time: '2:00 – 6:00 PM', price: 'Member rate · [PRICE]' }
+    };
+    const pad = (n) => (n < 10 ? '0' : '') + n;
+    const key = (y, m, d) => y + '-' + pad(m) + '-' + pad(d);
+    const seatsFor = (k, cap) => { let h = 0; for (let i = 0; i < k.length; i++) h = (h * 31 + k.charCodeAt(i)) % 997; const left = h % (cap + 1); return left; };
+    const seatInfo = (k, cap) => { const l = seatsFor(k, cap); return l === 0 ? { seats: 'Sold out', seatsShort: 'Full', seatColor: '#D98B6E', soldOut: true } : { seats: l + ' of ' + cap + ' spots left', seatsShort: l + ' left', seatColor: l <= 4 ? '#E8C98A' : '#C2B2A6', soldOut: false }; };
+    const ev = [];
+    const sat = [[2026,11,21],[2026,11,28],[2026,12,5],[2026,12,12],[2026,12,19]];
+    const sun = [[2026,11,22],[2026,11,29],[2026,12,6],[2026,12,13],[2026,12,20]];
+    [[sat, P.sat, 'Sat'], [sun, P.sun, 'Sun']].forEach(([list, p, ab]) => list.forEach((d, i) => {
+      const k = key(d[0], d[1], d[2]); const a = i * 2, b = a + 1; const s = seatInfo(k + p.key, 18);
+      ev.push({ date: k, p, short: ab + ' ' + (i + 1) + '/5 · ' + s.seatsShort, title: p.name + ' · Session ' + (i + 1) + ' of 5', detail: 'Workshops ' + pad(a + 1) + ' & ' + pad(b + 1) + ': ' + WS[a] + ' · ' + WS[b], time: p.time, cta: s.soldOut ? 'Join waitlist' : 'Book full series · $750', hasDrop: !s.soldOut, ...s });
+    }));
+    const intW = [[0,1],[2,3],[4,5],[6],[7],[8],[9]];
+    for (let i = 0; i < 7; i++) {
+      const dt = new Date(2026, 10, 30 + i); const k = key(dt.getFullYear(), dt.getMonth() + 1, dt.getDate()); const s = seatInfo('int2026', 18);
+      ev.push({ date: k, p: P.int, short: 'Intensive ' + (i + 1) + '/7 · ' + s.seatsShort, title: 'Intensive · Day ' + (i + 1) + ' of 7', detail: 'Workshop' + (intW[i].length > 1 ? 's ' : ' ') + intW[i].map((w) => pad(w + 1)).join(' & ') + ': ' + intW[i].map((w) => WS[w]).join(' · '), time: P.int.time, cta: 'Book the intensive · $750', hasDrop: false, ...s });
+    }
+    const specials = [
+      [2026,11,28,'Friendsgiving Fall Cocktails','Apple, pear and spice: batchable fall drinks for the holiday table.','7:00 – 9:30 PM','$85'],
+      [2026,12,13,'Holiday Punch & Eggnog','Big-format punches and a from-scratch eggnog for holiday hosting.','7:00 – 9:30 PM','$85'],
+      [2026,12,31,'New Year’s Eve Speakeasy Night','Ring in 2027 behind the bar: guided champagne cocktails, a midnight toast and the speakeasy to yourselves.','9:00 PM – 1:00 AM','$125'],
+      [2027,1,16,'Winter Warmers','Hot toddies, mulled wine and spiced rum drinks for the cold months.','7:00 – 9:30 PM','$85']
+    ];
+    specials.forEach(([y, m, d, t, desc, time, price]) => { const k = key(y, m, d); const s = seatInfo(k + 'sp', 18); ev.push({ date: k, p: P.sp, short: '✦ ' + t.split(' ')[0] + ' · ' + s.seatsShort, title: t, detail: desc, time, cta: s.soldOut ? 'Join waitlist' : 'Book · ' + price, hasDrop: false, ...s }); });
+    const fridays = [[2026,11,20],[2026,11,27],[2026,12,4],[2026,12,11],[2026,12,18],[2027,1,8],[2027,1,15],[2027,1,22],[2027,1,29]];
+    fridays.forEach((d) => { const k = key(d[0], d[1], d[2]); const s = seatInfo(k + 'mem', 24); ev.push({ date: k, p: P.mem, short: 'Members · ' + s.seatsShort, title: 'Member Friday', detail: P.mem.desc, time: P.mem.time, cta: 'Reserve · members', hasDrop: false, ...s }); });
+    const dates = {
+      sat: 'Nov 21 · Nov 28 · Dec 5\nDec 12 · Dec 19',
+      sun: 'Nov 22 · Nov 29 · Dec 6\nDec 13 · Dec 20',
+      int: 'Mon Nov 30 – Sun Dec 6',
+      sp: 'Nov 28 · Friendsgiving\nDec 13 · Holiday Punch\nDec 31 · New Year’s Eve\nJan 16 · Winter Warmers',
+      mem: 'Every Friday\nClosed Dec 25 & Jan 1'
+    };
+    const first = { sat: ['2026-11-21', 0], sun: ['2026-11-22', 0], int: ['2026-11-30', 0], sp: ['2026-11-28', 0], mem: ['2026-11-20', 0] };
+    return { P, ev, dates, first };
+  }
+  renderVals() {
+    const { P, ev, dates, first } = this.data();
+    const st = this.state;
+    const MONTHS = [[2026, 11, 'November 2026'], [2026, 12, 'December 2026'], [2027, 1, 'January 2027']];
+    const [y, m, monthLabel] = MONTHS[st.month];
+    const pad = (n) => (n < 10 ? '0' : '') + n;
+    const shown = ev.filter((e) => st.filter === 'all' || e.p.key === st.filter);
+    const startDow = new Date(y, m - 1, 1).getDay();
+    const days = new Date(y, m, 0).getDate();
+    const blank = () => ({ blank: true, label: '', events: [], bg: '#120909', ring: 'none', dim: 1, aria: 'Empty', selected: 'false', pick: () => {} });
+    const cells = [];
+    for (let i = 0; i < startDow; i++) cells.push(blank());
+    for (let d = 1; d <= days; d++) {
+      const k = y + '-' + pad(m) + '-' + pad(d);
+      const es = shown.filter((e) => e.date === k).map((e) => ({ color: e.p.color, short: e.short }));
+      const sel = st.sel === k;
+      cells.push({ blank: false, label: String(d), events: es, bg: sel ? '#3A1A18' : '#160B0B', ring: sel ? '2px solid #F3EDE3' : 'none', dim: es.length ? 1 : 0.5, selected: sel ? 'true' : 'false', aria: monthLabel.split(' ')[0] + ' ' + d + (es.length ? ', ' + es.length + ' session' + (es.length > 1 ? 's' : '') : ''), pick: () => this.setState({ sel: k }) });
+    }
+    while (cells.length % 7) cells.push(blank());
+    const [sy, sm, sd] = st.sel.split('-').map(Number);
+    const selLabel = new Date(sy, sm - 1, sd).toLocaleDateString('en-US', { weekday: 'long', month: 'short', day: 'numeric' });
+    const selEvents = shown.filter((e) => e.date === st.sel).map((e) => ({ ...e, color: e.p.color, program: e.p.name }));
+    const filterDefs = [['all', 'All', 'transparent'], ['sat', 'Saturdays', P.sat.color], ['sun', 'Sundays', P.sun.color], ['int', 'Intensive', P.int.color], ['sp', 'Special', P.sp.color], ['mem', 'Members', P.mem.color]];
+    const filters = filterDefs.map(([k, label, dot]) => ({ label, dot, pressed: st.filter === k ? 'true' : 'false', bg: st.filter === k ? '#F3EDE3' : 'transparent', fg: st.filter === k ? '#160B0B' : '#F3EDE3', pick: () => this.setState({ filter: k }) }));
+    const programs = ['sat', 'sun', 'int', 'sp', 'mem'].map((k) => ({ ...P[k], dates: dates[k], show: () => this.setState({ filter: k, sel: first[k][0], month: first[k][1] }) }));
+    return {
+      accent: this.props.accent ?? '#E8C98A',
+      monthLabel, cells, weekdays: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
+      prev: () => this.setState({ month: Math.max(0, st.month - 1) }), next: () => this.setState({ month: Math.min(2, st.month + 1) }),
+      prevDisabled: st.month === 0, nextDisabled: st.month === 2,
+      filters, selLabel, selEvents, noEvents: selEvents.length === 0, programs
+    };
+  }
+}
+</script>
+</body>
+</html>

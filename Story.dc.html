@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<title>New York Mixology — Our Story</title>
+<script src="./dc-runtime.js"></script>
+<script src="assets/lenis.min.js"></script>
+<link rel="stylesheet" href="./theme.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800;900&amp;family=Azeret+Mono:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#160B0B}
+html.lenis,html.lenis body{height:auto}.lenis:not(.lenis-autoToggle).lenis-stopped{overflow:clip}.lenis [data-lenis-prevent],.lenis [data-lenis-prevent-horizontal]{overscroll-behavior:contain}.lenis.lenis-smooth iframe{pointer-events:none}
+a{color:#F3EDE3}a:hover{color:#E8C98A}
+html,body,*{cursor:url(assets/cursor-shaker.png) 12 10,auto}
+a,a *,button,button *,summary,label,select,[role=button]{cursor:url(assets/cursor-shaker-pour.png) 7 16,pointer!important}
+input,textarea{cursor:text!important}
+.nym-fill{font-weight:700;color:transparent;background-image:linear-gradient(to top,var(--nym-acc,#E8C98A) 50%,#F3EDE3 50%);background-size:100% 200%;background-position:0 0;-webkit-background-clip:text;background-clip:text;-webkit-box-decoration-break:clone;box-decoration-break:clone;animation:nym-fill linear both;animation-timeline:--nymfill}
+@keyframes nym-fill{from{background-position:0 0}to{background-position:0 100%}}
+@supports not (animation-timeline:view()){.nym-fill{animation:none;background-position:0 100%}}
+@media (prefers-reduced-motion:reduce){.nym-fill{animation:none;background-position:0 100%}}
+.mnav{display:none;position:relative}
+.mnav>summary{list-style:none;cursor:pointer;border:1px solid #F3EDE3;padding:10px 16px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;gap:10px}
+.mnav>summary::-webkit-details-marker{display:none}
+.mnav[open]>summary{background:#F3EDE3;color:#160B0B}
+.mnav>div{position:absolute;right:0;top:calc(100% + 8px);z-index:60;width:min(300px,86vw);background:#160B0B;border:1px solid #4A2723;padding:12px 0;display:flex;flex-direction:column}
+.mnav>div a{text-decoration:none;padding:14px 20px;font-size:15px;letter-spacing:.14em;text-transform:uppercase}
+@media (max-width:1100px){
+ nav[aria-label="Main"]{gap:18px!important}
+ [style*="padding"][style*=" 48px"]{padding-left:32px!important;padding-right:32px!important}
+ a[aria-label^="Next up"]{margin-left:-32px!important;margin-right:-32px!important}
+ [style*="margin: 0px -48px"]{margin-left:-32px!important;margin-right:-32px!important}
+}
+@media (max-width:900px){
+ .mnav{display:block}
+ nav[aria-label="Main"]>a:not(:last-child){display:none!important}
+ header{align-items:center!important}
+ header img[alt="Mixology New York"]{height:60px!important}
+ [style*="repeat(12, minmax(0px, 1fr))"]{grid-template-columns:1fr!important}
+ [style*="repeat(12, minmax(0px, 1fr))"]>*{grid-column:auto!important}
+ article[style*="min-height: 720px"]{min-height:0!important}
+ [style*="min-height: 520px"]{min-height:340px!important}
+ [style*="position: sticky; top: 48px; height: 680px"]{position:relative!important;top:auto!important;height:420px!important}
+}
+@media (max-width:640px){
+ [style*="padding"][style*=" 48px"]{padding-left:20px!important;padding-right:20px!important}
+ [style*="margin: 0px -48px"]{margin-left:-20px!important;margin-right:-20px!important}
+ a[aria-label^="Next up"]{margin-left:-20px!important;margin-right:-20px!important;overflow:hidden}
+ a[aria-label^="Next up"] svg{width:300%!important;margin-left:-100%}
+ nav[aria-label="Main"]>a:last-child{padding:10px 14px!important;font-size:13px}
+ h1[style*="space-between"],h2[style*="space-between"]{font-size:12.5vw!important}
+ [style*="grid-template-columns: repeat(3, minmax(0px, 1fr))"]{grid-template-columns:1fr!important;gap:12px!important}
+ [style*="grid-template-columns: repeat(3, minmax(0px, 1fr))"]>*{text-align:left!important;align-self:start!important}
+ [style*="grid-template-columns: repeat(3, minmax(0px, 1fr))"]>div:empty{display:none}
+ article[style*="position: sticky; top: 0px; height: 860px"]{height:100svh!important;min-height:560px}
+ img[alt="Mixology New York"][style*="height: 200px"]{height:110px!important}
+ img[style*="height: 120px"][style*="opacity: 0.35"]{height:70px!important}
+ .marq{font-size:36px!important}
+ [style*="font-size: 56px; line-height: 1; white-space: nowrap"]{font-size:36px!important}
+ .wcard.l,.wcard.r{align-self:center!important}
+ .wcard img{flex-basis:100%!important;width:100%!important;height:200px!important}
+ [style*="font-size: clamp(80px, 16.5vw, 250px)"]{font-size:18vw!important}
+ section[style*="height: 100svh"][style*="min-height: 620px"]{min-height:560px!important}
+ details summary{font-size:17px!important}
+ footer [style*="font-size: 17px"]{font-size:14px!important}
+ [style*="padding: 64px 48px"]{padding:40px 20px!important}
+ [style*="padding: 160px 48px"],[style*="padding: 140px 48px"],[style*="padding: 120px 48px"]{padding-top:80px!important;padding-bottom:80px!important}
+}
+
+@keyframes nym-rise{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:none}}
+@keyframes nym-zoom{from{transform:scale(1.18)}to{transform:scale(1)}}
+@keyframes nym-marq{to{transform:translateX(-50%)}}
+.reveal{animation:nym-rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+.zoom{animation:nym-zoom linear both;animation-timeline:view();animation-range:entry 0% exit 0%}
+.marq{animation:nym-marq 38s linear infinite}
+@supports not (animation-timeline:view()){.reveal,.zoom{animation:none}}
+@media (prefers-reduced-motion:reduce){.reveal,.zoom,.marq{animation:none}}
+</style>
+</helmet>
+<div style="background: #160B0B; color: #F3EDE3; font-family: 'Azeret Mono', ui-monospace, monospace; font-size: 15px; line-height: 1.5">
+<section style="position: relative; height: 100svh; min-height: 620px; max-height: 900px; overflow: hidden">
+<img class="zoom" src="assets/pexels-15750727.jpg" alt="The bar at 66 West 39th Street, early evening" style="position: absolute; inset: 0; background: #3B1C17; object-fit: cover; display: block; width: 100%; height: 100%;">
+<div style="position: absolute; inset: 0; background: rgba(22,8,8,0.4)"></div>
+<div style="position: relative; height: 100%; box-sizing: border-box; padding: 28px 48px 40px; display: flex; flex-direction: column; justify-content: space-between">
+<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 24px; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase">
+<a href="Main.dc.html" aria-label="New York Mixology home" style="display: block"><img src="assets/logo-cream.png" alt="Mixology New York" style="height: 84px; width: auto; display: block"></a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px">
+<details class="mnav"><summary aria-label="Menu">Menu <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7h18M3 12h18M3 17h18"></path></svg></summary><div><a href="Main.dc.html">Home</a><a href="Story.dc.html">Story</a><a href="Classes.dc.html">Workshops</a><a href="Calendar.dc.html">Calendar</a><a href="Events.dc.html">Private Events</a></div></details>
+<a href="Story.dc.html" aria-current="page" style="text-decoration: none; color: {{accent}}">Story</a>
+<a href="Classes.dc.html" style="text-decoration: none">Workshops</a>
+<a href="Calendar.dc.html" style="text-decoration: none">Calendar</a>
+<a href="Events.dc.html" style="text-decoration: none">Private Events</a>
+<a href="Calendar.dc.html" style="text-decoration: none; border: 1px solid #F3EDE3; padding: 10px 20px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Book a workshop</a>
+</nav>
+</header>
+<a href="Calendar.dc.html" aria-label="Next up: New Year’s Eve Speakeasy Night, Thursday December 31, 9 PM to 1 AM. Get tickets." style="display: block; margin: 0 -48px; text-decoration: none"><svg viewBox="0 0 1440 220" aria-hidden="true" style="display: block; width: 100%; height: auto; overflow: visible"><path id="nym-ribbon" d="M -60 45 H 300 A 40 40 0 0 1 340 85 V 135 A 40 40 0 0 0 380 175 H 680 A 40 40 0 0 0 720 135 V 85 A 40 40 0 0 1 760 45 H 1060 A 40 40 0 0 1 1100 85 V 135 A 40 40 0 0 0 1140 175 H 1500" fill="none" stroke="{{accent}}" stroke-width="50"></path><text font-family="Epilogue, sans-serif" font-weight="800" font-size="20" letter-spacing="1" fill="#160B0B" dy="7" textLength="5750" lengthAdjust="spacing"><textPath href="#nym-ribbon" startOffset="0">NEXT UP ✦ NEW YEAR’S EVE SPEAKEASY NIGHT ✦ DEC 31 · 9 PM – 1 AM ✦ GET TICKETS → ✦ NEXT UP ✦ NEW YEAR’S EVE SPEAKEASY NIGHT ✦ DEC 31 · 9 PM – 1 AM ✦ GET TICKETS → ✦ NEXT UP ✦ NEW YEAR’S EVE SPEAKEASY NIGHT ✦ DEC 31 · 9 PM – 1 AM ✦ GET TICKETS → ✦ NEXT UP ✦ NEW YEAR’S EVE SPEAKEASY NIGHT ✦ DEC 31 · 9 PM – 1 AM ✦ GET TICKETS → ✦ NEXT UP ✦ NEW YEAR’S EVE SPEAKEASY NIGHT ✦ DEC 31 · 9 PM – 1 AM ✦ GET TICKETS → ✦ <animate attributeName="startOffset" from="0" to="-1150" dur="24s" repeatCount="indefinite"></animate></textPath></text></svg></a>
+<div style="display: flex; flex-direction: column; gap: 32px">
+<h1 style="margin: 0; display: flex; justify-content: space-between; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 150px; line-height: 1"><span>S</span><span>T</span><span>O</span><span>R</span><span>Y</span></h1>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; font-size: clamp(16px, 2vw, 26px); text-transform: uppercase; line-height: 1.45">
+<div>Since 2001<br>25 years<br>One address</div>
+<div style="text-align: center; align-self: end"><span style="font-size: 16px; letter-spacing: 0.14em">↓ Scroll</span></div>
+<div style="text-align: right">66 W 39th St<br>Bryant Park<br>New York</div>
+</div>
+</div>
+</div>
+</section>
+<section style="position: relative; height: calc(1.9 * min(100svh, 900px)); view-timeline-name: --nymfill; --nym-acc: {{accent}}">
+<div style="position: sticky; top: 0; height: min(100svh, 900px); display: flex; align-items: center">
+<div style="max-width: 1180px; margin: 0 auto; padding: 0 48px; box-sizing: border-box; width: 100%">
+<p class="reveal" style="margin: 0; font-size: clamp(32px, 4.4vw, 60px); font-weight: 300; line-height: 1.15">For 25 years, New Yorkers came to us to learn the <strong class="nym-fill" style="animation-range: contain 8% contain 40%">craft</strong> behind the bar. Now we teach <strong class="nym-fill" style="animation-range: contain 48% contain 85%">everyone</strong> else, too.</p>
+</div>
+</div>
+</section>
+<section id="nym-liq" aria-label="Timeline" style="position: relative; height: calc(4 * min(100svh, 900px))">
+<svg width="0" height="0" aria-hidden="true" style="position: absolute"><defs><clipPath id="nym-liq-1" clipPathUnits="objectBoundingBox"><path d="{{liq1}}"></path></clipPath><clipPath id="nym-liq-2" clipPathUnits="objectBoundingBox"><path d="{{liq2}}"></path></clipPath><clipPath id="nym-liq-3" clipPathUnits="objectBoundingBox"><path d="{{liq3}}"></path></clipPath></defs></svg>
+<div style="position: sticky; top: 0; height: min(100svh, 900px); overflow: hidden">
+<article style="position: absolute; inset: 0; overflow: hidden; background: #160B0B;">
+<img src="assets/pexels-1189261.jpg" alt="The New York Bartending School®" style="position: absolute; inset: 0; background: #2E1412; object-fit: cover; display: block; width: 100%; height: 100%;">
+<div style="position: absolute; inset: 0; background: rgba(22,8,8,0.35)"></div>
+<div style="position: relative; height: 100%; box-sizing: border-box; padding: 48px; display: flex; flex-direction: column; justify-content: space-between">
+<div style="display: flex; justify-content: space-between; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase"><span>Chapter 01</span><span>01 / 04</span></div>
+<div style="display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(64px, 12vw, 200px); line-height: 0.9">2001</h2>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<p style="margin: 0; font-size: clamp(22px, 2.4vw, 34px); text-transform: uppercase; max-width: 560px; line-height: 1.2">The New York Bartending School®</p>
+<p style="margin: 0; max-width: 420px; color: #E3D8CC">A registered school opens in Midtown to train the city's bartenders, one station at a time.</p>
+</div>
+</div>
+</div>
+</article>
+<article style="position: absolute; inset: 0; overflow: hidden; background: #160B0B; clip-path: url(#nym-liq-1);">
+<img src="assets/pexels-16807992.jpg" alt="Thousands of pours later" style="position: absolute; inset: 0; background: #3A1A18; object-fit: cover; display: block; width: 100%; height: 100%;">
+<div style="position: absolute; inset: 0; background: rgba(22,8,8,0.35)"></div>
+<div style="position: relative; height: 100%; box-sizing: border-box; padding: 48px; display: flex; flex-direction: column; justify-content: space-between">
+<div style="display: flex; justify-content: space-between; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase"><span>Chapter 02</span><span>02 / 04</span></div>
+<div style="display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(64px, 12vw, 200px); line-height: 0.9">25 YEARS</h2>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<p style="margin: 0; font-size: clamp(22px, 2.4vw, 34px); text-transform: uppercase; max-width: 560px; line-height: 1.2">Thousands of pours later</p>
+<p style="margin: 0; max-width: 420px; color: #E3D8CC">Decades of hospitality experience — craft mixology, sommelier service and bar ownership — passed on steps from Bryant Park.</p>
+</div>
+</div>
+</div>
+</article>
+<article style="position: absolute; inset: 0; overflow: hidden; background: #160B0B; clip-path: url(#nym-liq-2);">
+<img src="assets/pexels-29850671.jpg" alt="A new name: New York Mixology" style="position: absolute; inset: 0; background: #4A231C; object-fit: cover; display: block; width: 100%; height: 100%;">
+<div style="position: absolute; inset: 0; background: rgba(22,8,8,0.35)"></div>
+<div style="position: relative; height: 100%; box-sizing: border-box; padding: 48px; display: flex; flex-direction: column; justify-content: space-between">
+<div style="display: flex; justify-content: space-between; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase"><span>Chapter 03</span><span>03 / 04</span></div>
+<div style="display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(64px, 12vw, 200px); line-height: 0.9">2026</h2>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<p style="margin: 0; font-size: clamp(22px, 2.4vw, 34px); text-transform: uppercase; max-width: 560px; line-height: 1.2">A new name: New York Mixology</p>
+<p style="margin: 0; max-width: 420px; color: #E3D8CC">The school evolves into a premium recreational workshop space for immersive, hands-on skill-building.</p>
+</div>
+</div>
+</div>
+</article>
+<article style="position: absolute; inset: 0; overflow: hidden; background: #160B0B; clip-path: url(#nym-liq-3);">
+<img src="assets/pexels-4279096.jpg" alt="Two rooms, one rule" style="position: absolute; inset: 0; background: #3B1C17; object-fit: cover; display: block; width: 100%; height: 100%;">
+<div style="position: absolute; inset: 0; background: rgba(22,8,8,0.35)"></div>
+<div style="position: relative; height: 100%; box-sizing: border-box; padding: 48px; display: flex; flex-direction: column; justify-content: space-between">
+<div style="display: flex; justify-content: space-between; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase"><span>Chapter 04</span><span>04 / 04</span></div>
+<div style="display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(64px, 12vw, 200px); line-height: 0.9">TODAY</h2>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<p style="margin: 0; font-size: clamp(22px, 2.4vw, 34px); text-transform: uppercase; max-width: 560px; line-height: 1.2">Two rooms, one rule</p>
+<p style="margin: 0; max-width: 420px; color: #E3D8CC">An 18-station Bar Lab and a speakeasy for culinary cocktails, with real ingredients only.</p>
+</div>
+</div>
+</div>
+</article>
+</div>
+</section>
+<div aria-hidden="true" style="overflow: hidden; padding: 28px 0; border-top: 1px solid #4A2723; border-bottom: 1px solid #4A2723">
+<div class="marq" style="display: flex; width: max-content; gap: 48px; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 56px; line-height: 1; white-space: nowrap; color: {{accent}}"><span>NO COLORED WATER</span><span>✕</span><span>REAL INGREDIENTS</span><span>✕</span><span>REAL FLAVOR</span><span>✕</span><span>NO COLORED WATER</span><span>✕</span><span>REAL INGREDIENTS</span><span>✕</span><span>REAL FLAVOR</span><span>✕</span></div>
+</div>
+<section style="padding: 140px 48px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 64px">
+<h2 class="reveal" style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(40px, 5vw, 72px); line-height: 1; ">WHAT WE BELIEVE</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
+<article class="reveal" style="display: flex; flex-direction: column; gap: 20px">
+<img src="assets/pexels-5946980.jpg" alt="Real ingredients" style="background: #3A1A18; box-sizing: border-box; height: 420px; object-fit: cover; display: block; width: 100%;">
+<span style="font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 48px; line-height: 1; color: {{accent}}">01</span>
+<strong style="font-weight: 500; text-transform: uppercase; font-size: 24px">Real ingredients</strong>
+<span style="color: #C2B2A6">Organic produce, real spirits and house-made syrups. Never colored water or artificial substitutes.</span>
+</article><article class="reveal" style="display: flex; flex-direction: column; gap: 20px">
+<img src="assets/pexels-10331388.jpg" alt="Hands-on, always" style="background: #3A1A18; box-sizing: border-box; height: 420px; object-fit: cover; display: block; width: 100%;">
+<span style="font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 48px; line-height: 1; color: {{accent}}">02</span>
+<strong style="font-weight: 500; text-transform: uppercase; font-size: 24px">Hands-on, always</strong>
+<span style="color: #C2B2A6">You don't watch from a seat. Every guest has a station and makes every drink.</span>
+</article><article class="reveal" style="display: flex; flex-direction: column; gap: 20px">
+<img src="assets/pexels-8939972.jpg" alt="Beginners welcome" style="background: #3A1A18; box-sizing: border-box; height: 420px; object-fit: cover; display: block; width: 100%;">
+<span style="font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 48px; line-height: 1; color: {{accent}}">03</span>
+<strong style="font-weight: 500; text-transform: uppercase; font-size: 24px">Beginners welcome</strong>
+<span style="color: #C2B2A6">No experience needed. We start at the basics and build to advanced techniques.</span>
+</article>
+</div>
+</div>
+</section>
+
+<section style="padding: 0 48px 140px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<h2 class="reveal" style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(40px, 5vw, 72px); line-height: 1; ">BEHIND THE BAR</h2>
+<p style="margin: 0; max-width: 420px; color: #C2B2A6">The bartenders who'll guide your night.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<article class="reveal" style="display: flex; flex-direction: column; gap: 12px">
+<div role="img" aria-label="Portrait placeholder for a team member" style="background: #2E1412; display: flex; align-items: flex-end; padding: 16px; box-sizing: border-box; color: #A88A7E; font-size: 14px; height: 380px;">[PORTRAIT]</div>
+<div style="display: flex; justify-content: space-between; text-transform: uppercase; font-size: 18px"><span>[NAME]</span><span style="color: #C2B2A6">[ROLE]</span></div>
+</article><article class="reveal" style="display: flex; flex-direction: column; gap: 12px">
+<div role="img" aria-label="Portrait placeholder for a team member" style="background: #3A1A18; display: flex; align-items: flex-end; padding: 16px; box-sizing: border-box; color: #A88A7E; font-size: 14px; height: 380px;">[PORTRAIT]</div>
+<div style="display: flex; justify-content: space-between; text-transform: uppercase; font-size: 18px"><span>[NAME]</span><span style="color: #C2B2A6">[ROLE]</span></div>
+</article><article class="reveal" style="display: flex; flex-direction: column; gap: 12px">
+<div role="img" aria-label="Portrait placeholder for a team member" style="background: #4A231C; display: flex; align-items: flex-end; padding: 16px; box-sizing: border-box; color: #A88A7E; font-size: 14px; height: 380px;">[PORTRAIT]</div>
+<div style="display: flex; justify-content: space-between; text-transform: uppercase; font-size: 18px"><span>[NAME]</span><span style="color: #C2B2A6">[ROLE]</span></div>
+</article><article class="reveal" style="display: flex; flex-direction: column; gap: 12px">
+<div role="img" aria-label="Portrait placeholder for a team member" style="background: #3B1C17; display: flex; align-items: flex-end; padding: 16px; box-sizing: border-box; color: #A88A7E; font-size: 14px; height: 380px;">[PORTRAIT]</div>
+<div style="display: flex; justify-content: space-between; text-transform: uppercase; font-size: 18px"><span>[NAME]</span><span style="color: #C2B2A6">[ROLE]</span></div>
+</article>
+</div>
+</div>
+</section>
+
+<section aria-label="Find us" style="display: flex; flex-wrap: wrap; border-top: 1px solid #4A2723; border-bottom: 1px solid #4A2723">
+<div style="flex: 1 1 560px; min-height: 560px; position: relative; overflow: hidden"><img class="zoom" src="assets/pexels-6499210.jpg" alt="66 West 39th Street near Bryant Park" style="background: #2E1412; box-sizing: border-box; position: absolute; inset: 0; object-fit: cover; display: block; width: 100%; height: 100%;"></div>
+<div class="reveal" style="flex: 1 1 420px; padding: 64px 48px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 40px">
+<h2 style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(36px, 4vw, 60px); line-height: 1; ">FIND US</h2>
+<div style="text-transform: uppercase; font-size: 24px; line-height: 1.45">66 West 39th Street<br>New York, NY<br>Steps from Bryant Park</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<a href="https://www.google.com/maps/search/?api=1&amp;query=66+West+39th+Street+New+York" style="text-decoration: none; background: #F3EDE3; color: #160B0B; padding: 16px 28px; letter-spacing: 0.14em; font-size: 15px; text-transform: uppercase">Open in Maps</a>
+<a href="tel:2127688460" style="text-decoration: none; border: 1px solid #F3EDE3; padding: 16px 28px; letter-spacing: 0.14em; font-size: 15px; text-transform: uppercase">212.768.8460</a>
+</div>
+</div>
+</section>
+
+<section style="padding: 140px 48px">
+<div style="max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
+<a href="Classes.dc.html" style="text-decoration: none; position: relative; height: 520px; overflow: hidden; display: block">
+<img class="zoom" src="assets/pexels-16807989.jpg" alt="A workshop in progress" style="background: #3A1A18; box-sizing: border-box; position: absolute; inset: 0; object-fit: cover; display: block; width: 100%; height: 100%;">
+<div style="position: absolute; inset: 0; padding: 40px; display: flex; flex-direction: column; justify-content: flex-end; gap: 12px; background: rgba(22,8,8,0.5)">
+<span style="font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(36px, 4vw, 56px); line-height: 1">TAKE A CLASS →</span>
+<span style="text-transform: uppercase; letter-spacing: 0.14em; font-size: 15px">Bar Lab · Speakeasy</span>
+</div>
+</a>
+<a href="Events.dc.html" style="text-decoration: none; position: relative; height: 520px; overflow: hidden; display: block">
+<img class="zoom" src="assets/pexels-6405773.jpg" alt="A private party" style="background: #4A231C; box-sizing: border-box; position: absolute; inset: 0; object-fit: cover; display: block; width: 100%; height: 100%;">
+<div style="position: absolute; inset: 0; padding: 40px; display: flex; flex-direction: column; justify-content: flex-end; gap: 12px; background: rgba(22,8,8,0.5)">
+<span style="font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(36px, 4vw, 56px); line-height: 1">HOST AN EVENT →</span>
+<span style="text-transform: uppercase; letter-spacing: 0.14em; font-size: 15px">Teams · Milestones · Rental</span>
+</div>
+</a>
+</div>
+</section>
+<footer style="padding: 80px 48px 40px; display: flex; flex-direction: column; gap: 64px; border-top: 1px solid #4A2723">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; text-transform: uppercase; font-size: 17px; line-height: 1.6">
+<div>66 West 39th Street<br>New York, NY<br>Steps from Bryant Park</div>
+<div>Call or text<br><a href="tel:2127688460">212.768.8460</a></div>
+<nav aria-label="Footer" style="display: flex; flex-direction: column"><a href="Story.dc.html">Story</a><a href="Classes.dc.html">Workshops</a><a href="Calendar.dc.html">Calendar</a><a href="Events.dc.html">Private events</a><a href="#">Gift cards</a></nav>
+<nav aria-label="Social" style="display: flex; flex-direction: column; text-align: right"><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">YouTube</a></nav>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px"><img src="assets/logo-cream.png" alt="Mixology New York" style="height: 200px; width: auto; display: block"><img src="assets/mark-cream.png" alt="" aria-hidden="true" style="height: 120px; width: auto; display: block; opacity: 0.35"></div>
+<p style="margin: 0; color: #C2B2A6; font-size: 14px">© 2001–2026 New York Mixology™ · Formerly New York Bartending School®</p>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#E8C98A","options":["#E8C98A","#D7E0A8","#E9A68C","#F3EDE3"]},"$preview":{"width":1440,"height":7400}}'>
+class Component extends DCLogic {
+  startLenis() {
+    try {
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (window.Lenis && !reduce) this.lenis = new window.Lenis({ autoRaf: true, anchors: true, lerp: 0.08 });
+    } catch (e) {}
+  }
+  liqPath(f) {
+    const h = 1.09 - 1.18 * f, wave = Math.sin(Math.PI * f), surge = Math.cos(f * Math.PI * 2) * wave, r = (n) => n.toFixed(4);
+    return 'M0 ' + r(h + .04 * surge) + ' C.22 ' + r(h - .13 * wave) + ' .37 ' + r(h - .07 * surge) + ' .52 ' + r(h) + ' S.82 ' + r(h + .1 * wave) + ' 1 ' + r(h - .04 * surge) + ' V1.2H0Z';
+  }
+  onLiq() {
+    if (this.liqQueued) return;
+    this.liqQueued = true;
+    requestAnimationFrame(() => {
+      this.liqQueued = false;
+      const sec = document.getElementById('nym-liq');
+      if (!sec || !sec.firstElementChild) return;
+      const stage = sec.children[1] || sec.firstElementChild;
+      const b = sec.getBoundingClientRect();
+      const travel = Math.max(1, b.height - stage.offsetHeight);
+      const p = Math.max(0, Math.min(1, -b.top / travel));
+      const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const cur = this.state && this.state.liqP != null ? this.state.liqP : -1;
+      if (Math.abs(p - cur) > 0.001) this.setState({ liqP: reduce ? Math.round(p * 3) / 3 : p });
+    });
+  }
+  componentDidMount() {
+    this.startLenis();
+    this.onLiqBound = () => this.onLiq();
+    window.addEventListener('scroll', this.onLiqBound, { passive: true });
+    window.addEventListener('resize', this.onLiqBound);
+    this.onLiq();
+  }
+  componentWillUnmount() {
+    if (this.lenis) this.lenis.destroy();
+    window.removeEventListener('scroll', this.onLiqBound);
+    window.removeEventListener('resize', this.onLiqBound);
+  }
+  renderVals() {
+    const p = this.state && this.state.liqP ? this.state.liqP : 0;
+    const f = (k) => Math.max(0, Math.min(1, p * 3 - (k - 1)));
+    return { accent: this.props.accent ?? '#E8C98A', liq1: this.liqPath(f(1)), liq2: this.liqPath(f(2)), liq3: this.liqPath(f(3)) };
+  }
+}
+</script>
+</body>
+</html>

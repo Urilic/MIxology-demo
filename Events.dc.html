@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<title>New York Mixology — Private Events</title>
+<script src="./dc-runtime.js"></script>
+<script src="assets/lenis.min.js"></script>
+<link rel="stylesheet" href="./theme.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800;900&amp;family=Azeret+Mono:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#160B0B}
+html.lenis,html.lenis body{height:auto}.lenis:not(.lenis-autoToggle).lenis-stopped{overflow:clip}.lenis [data-lenis-prevent],.lenis [data-lenis-prevent-horizontal]{overscroll-behavior:contain}.lenis.lenis-smooth iframe{pointer-events:none}
+a{color:#F3EDE3}a:hover{color:#E8C98A}
+html,body,*{cursor:url(assets/cursor-shaker.png) 12 10,auto}
+a,a *,button,button *,summary,label,select,[role=button]{cursor:url(assets/cursor-shaker-pour.png) 7 16,pointer!important}
+input,textarea{cursor:text!important}
+.nym-fill{font-weight:700;color:transparent;background-image:linear-gradient(to top,var(--nym-acc,#E8C98A) 50%,#F3EDE3 50%);background-size:100% 200%;background-position:0 0;-webkit-background-clip:text;background-clip:text;-webkit-box-decoration-break:clone;box-decoration-break:clone;animation:nym-fill linear both;animation-timeline:--nymfill}
+@keyframes nym-fill{from{background-position:0 0}to{background-position:0 100%}}
+@supports not (animation-timeline:view()){.nym-fill{animation:none;background-position:0 100%}}
+@media (prefers-reduced-motion:reduce){.nym-fill{animation:none;background-position:0 100%}}
+.mnav{display:none;position:relative}
+.mnav>summary{list-style:none;cursor:pointer;border:1px solid #F3EDE3;padding:10px 16px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;gap:10px}
+.mnav>summary::-webkit-details-marker{display:none}
+.mnav[open]>summary{background:#F3EDE3;color:#160B0B}
+.mnav>div{position:absolute;right:0;top:calc(100% + 8px);z-index:60;width:min(300px,86vw);background:#160B0B;border:1px solid #4A2723;padding:12px 0;display:flex;flex-direction:column}
+.mnav>div a{text-decoration:none;padding:14px 20px;font-size:15px;letter-spacing:.14em;text-transform:uppercase}
+@media (max-width:1100px){
+ nav[aria-label="Main"]{gap:18px!important}
+ [style*="padding"][style*=" 48px"]{padding-left:32px!important;padding-right:32px!important}
+ a[aria-label^="Next up"]{margin-left:-32px!important;margin-right:-32px!important}
+ [style*="margin: 0px -48px"]{margin-left:-32px!important;margin-right:-32px!important}
+}
+@media (max-width:900px){
+ .mnav{display:block}
+ nav[aria-label="Main"]>a:not(:last-child){display:none!important}
+ header{align-items:center!important}
+ header img[alt="Mixology New York"]{height:60px!important}
+ [style*="repeat(12, minmax(0px, 1fr))"]{grid-template-columns:1fr!important}
+ [style*="repeat(12, minmax(0px, 1fr))"]>*{grid-column:auto!important}
+ article[style*="min-height: 720px"]{min-height:0!important}
+ [style*="min-height: 520px"]{min-height:340px!important}
+ [style*="position: sticky; top: 48px; height: 680px"]{position:relative!important;top:auto!important;height:420px!important}
+}
+@media (max-width:640px){
+ [style*="padding"][style*=" 48px"]{padding-left:20px!important;padding-right:20px!important}
+ [style*="margin: 0px -48px"]{margin-left:-20px!important;margin-right:-20px!important}
+ a[aria-label^="Next up"]{margin-left:-20px!important;margin-right:-20px!important;overflow:hidden}
+ a[aria-label^="Next up"] svg{width:300%!important;margin-left:-100%}
+ nav[aria-label="Main"]>a:last-child{padding:10px 14px!important;font-size:13px}
+ h1[style*="space-between"],h2[style*="space-between"]{font-size:12.5vw!important}
+ [style*="grid-template-columns: repeat(3, minmax(0px, 1fr))"]{grid-template-columns:1fr!important;gap:12px!important}
+ [style*="grid-template-columns: repeat(3, minmax(0px, 1fr))"]>*{text-align:left!important;align-self:start!important}
+ [style*="grid-template-columns: repeat(3, minmax(0px, 1fr))"]>div:empty{display:none}
+ article[style*="position: sticky; top: 0px; height: 860px"]{height:100svh!important;min-height:560px}
+ img[alt="Mixology New York"][style*="height: 200px"]{height:110px!important}
+ img[style*="height: 120px"][style*="opacity: 0.35"]{height:70px!important}
+ .marq{font-size:36px!important}
+ [style*="font-size: 56px; line-height: 1; white-space: nowrap"]{font-size:36px!important}
+ .wcard.l,.wcard.r{align-self:center!important}
+ .wcard img{flex-basis:100%!important;width:100%!important;height:200px!important}
+ [style*="font-size: clamp(80px, 16.5vw, 250px)"]{font-size:18vw!important}
+ section[style*="height: 100svh"][style*="min-height: 620px"]{min-height:560px!important}
+ details summary{font-size:17px!important}
+ footer [style*="font-size: 17px"]{font-size:14px!important}
+ [style*="padding: 64px 48px"]{padding:40px 20px!important}
+ [style*="padding: 160px 48px"],[style*="padding: 140px 48px"],[style*="padding: 120px 48px"]{padding-top:80px!important;padding-bottom:80px!important}
+}
+
+@keyframes nym-rise{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:none}}
+@keyframes nym-zoom{from{transform:scale(1.18)}to{transform:scale(1)}}
+@keyframes nym-marq{to{transform:translateX(-50%)}}
+.reveal{animation:nym-rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+.zoom{animation:nym-zoom linear both;animation-timeline:view();animation-range:entry 0% exit 0%}
+.marq{animation:nym-marq 38s linear infinite}
+@supports not (animation-timeline:view()){.reveal,.zoom{animation:none}}
+@media (prefers-reduced-motion:reduce){.reveal,.zoom,.marq{animation:none}}
+</style>
+</helmet>
+<div style="background: #160B0B; color: #F3EDE3; font-family: 'Azeret Mono', ui-monospace, monospace; font-size: 15px; line-height: 1.5">
+
+<!-- HERO -->
+<section style="position: relative; height: 100svh; min-height: 620px; max-height: 960px; overflow: hidden">
+<div class="zoom" style="position: absolute; inset: 0; background: #3B1C17"><video src="assets/events.mp4" autoplay="" muted="" loop="" playsinline="" aria-hidden="true" style="width: 100%; height: 100%; object-fit: cover; display: block"></video></div>
+<div style="position: absolute; inset: 0; background: rgba(22,8,8,0.55)"></div>
+<div style="position: relative; height: 100%; box-sizing: border-box; padding: 28px 48px 40px; display: flex; flex-direction: column; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase">
+<a href="Main.dc.html" aria-label="New York Mixology home" style="display: block"><img src="assets/logo-cream.png" alt="Mixology New York" style="height: 84px; width: auto; display: block"></a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px">
+<details class="mnav"><summary aria-label="Menu">Menu <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7h18M3 12h18M3 17h18"></path></svg></summary><div><a href="Main.dc.html">Home</a><a href="Story.dc.html">Story</a><a href="Classes.dc.html">Workshops</a><a href="Calendar.dc.html">Calendar</a><a href="Events.dc.html">Private Events</a></div></details>
+<a href="Story.dc.html" style="text-decoration: none">Story</a>
+<a href="Classes.dc.html" style="text-decoration: none">Workshops</a>
+<a href="Calendar.dc.html" style="text-decoration: none">Calendar</a>
+<a href="Events.dc.html" aria-current="page" style="text-decoration: none; color: {{accent}}">Private Events</a>
+<a href="#inquire" style="text-decoration: none; border: 1px solid #F3EDE3; padding: 10px 20px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Inquire</a>
+</nav>
+</header>
+</div>
+<a href="Calendar.dc.html" aria-label="Next up: New Year’s Eve Speakeasy Night, Thursday December 31, 9 PM to 1 AM. Get tickets." style="display: block; margin: 0 -48px; text-decoration: none"><svg viewBox="0 0 1440 220" aria-hidden="true" style="display: block; width: 100%; height: auto; overflow: visible"><path id="nym-ribbon" d="M -60 45 H 300 A 40 40 0 0 1 340 85 V 135 A 40 40 0 0 0 380 175 H 680 A 40 40 0 0 0 720 135 V 85 A 40 40 0 0 1 760 45 H 1060 A 40 40 0 0 1 1100 85 V 135 A 40 40 0 0 0 1140 175 H 1500" fill="none" stroke="{{accent}}" stroke-width="50"></path><text font-family="Epilogue, sans-serif" font-weight="800" font-size="20" letter-spacing="1" fill="#160B0B" dy="7" textLength="5750" lengthAdjust="spacing"><textPath href="#nym-ribbon" startOffset="0">NEXT UP ✦ NEW YEAR’S EVE SPEAKEASY NIGHT ✦ DEC 31 · 9 PM – 1 AM ✦ GET TICKETS → ✦ NEXT UP ✦ NEW YEAR’S EVE SPEAKEASY NIGHT ✦ DEC 31 · 9 PM – 1 AM ✦ GET TICKETS → ✦ NEXT UP ✦ NEW YEAR’S EVE SPEAKEASY NIGHT ✦ DEC 31 · 9 PM – 1 AM ✦ GET TICKETS → ✦ NEXT UP ✦ NEW YEAR’S EVE SPEAKEASY NIGHT ✦ DEC 31 · 9 PM – 1 AM ✦ GET TICKETS → ✦ NEXT UP ✦ NEW YEAR’S EVE SPEAKEASY NIGHT ✦ DEC 31 · 9 PM – 1 AM ✦ GET TICKETS → ✦ <animate attributeName="startOffset" from="0" to="-1150" dur="24s" repeatCount="indefinite"></animate></textPath></text></svg></a>
+<div style="display: flex; flex-direction: column; gap: 32px">
+<h1 style="margin: 0; display: flex; justify-content: space-between; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 150px; line-height: 1"><span>E</span><span>V</span><span>E</span><span>N</span><span>T</span><span>S</span></h1>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; font-size: clamp(16px, 2vw, 26px); text-transform: uppercase; line-height: 1.45">
+<div>Team building<br>Social nights<br>Milestones</div>
+<div style="text-align: center; align-self: end"><a href="#inquire" style="text-decoration: none; font-size: 16px; letter-spacing: 0.14em; background: #F3EDE3; color: #160B0B; padding: 16px 28px; display: inline-block">Start your inquiry</a></div>
+<div style="text-align: right">Private speakeasy<br>Bryant Park<br>Venue rental</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- STATEMENT -->
+<section style="position: relative; height: calc(1.9 * min(100svh, 900px)); view-timeline-name: --nymfill; --nym-acc: {{accent}}">
+<div style="position: sticky; top: 0; height: min(100svh, 900px); display: flex; align-items: center">
+<div style="max-width: 1180px; margin: 0 auto; padding: 0 48px; box-sizing: border-box; width: 100%">
+<p class="reveal" style="margin: 0; font-size: clamp(32px, 4.4vw, 60px); font-weight: 300; line-height: 1.15">Your guests don't just drink here. They <strong class="nym-fill" style="animation-range: contain 5% contain 30%">shake</strong>, <strong class="nym-fill" style="animation-range: contain 33% contain 58%">stir</strong>, <strong class="nym-fill" style="animation-range: contain 61% contain 86%">taste</strong> and make the night themselves — with our bartenders guiding every pour.</p>
+</div>
+</div>
+</section>
+
+<!-- EVENT TYPES: alternating full-width rows -->
+<section aria-label="Event types" style="display: flex; flex-direction: column; gap: 0">
+<article style="display: flex; flex-wrap: wrap; min-height: 720px; border-top: 1px solid #4A2723">
+<div style="flex: 1 1 560px; position: relative; overflow: hidden; min-height: 520px"><img class="zoom" src="assets/pexels-5529903.jpg" alt="A corporate team at the Bar Lab stations" style="position: absolute; inset: 0; background: #2E1412; box-sizing: border-box; object-fit: cover; display: block; width: 100%; height: 100%;"></div>
+<div class="reveal" style="flex: 1 1 420px; padding: 64px 48px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 32px">
+<span style="font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; color: #C2B2A6">01 / 04</span>
+<div style="display: flex; flex-direction: column; gap: 20px"><h2 style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(36px, 4vw, 60px); line-height: 1">TEAM BUILDING</h2><p style="margin: 0; color: #C2B2A6; max-width: 420px">Corporate team building and networking people actually look forward to. Up to [CAPACITY] guests across 18 stations.</p></div>
+<div style="text-transform: uppercase; font-size: 20px; line-height: 1.5">Offsites<br>Client nights<br>Holiday parties</div>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap-reverse; min-height: 720px; border-top: 1px solid #4A2723">
+<div class="reveal" style="flex: 1 1 420px; padding: 64px 48px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 32px">
+<span style="font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; color: #C2B2A6">02 / 04</span>
+<div style="display: flex; flex-direction: column; gap: 20px"><h2 style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(36px, 4vw, 60px); line-height: 1">SOCIAL NIGHTS</h2><p style="margin: 0; color: #C2B2A6; max-width: 420px">Intimate gatherings with friends, family or a date — hands on, glass in hand.</p></div>
+<div style="text-transform: uppercase; font-size: 20px; line-height: 1.5">Date night<br>Friends<br>Family</div>
+</div>
+<div style="flex: 1 1 560px; position: relative; overflow: hidden; min-height: 520px"><img class="zoom" src="assets/pexels-544961.jpg" alt="Friends stirring drinks" style="position: absolute; inset: 0; background: #3A1A18; box-sizing: border-box; object-fit: cover; display: block; width: 100%; height: 100%;"></div>
+</article>
+<article style="display: flex; flex-wrap: wrap; min-height: 720px; border-top: 1px solid #4A2723">
+<div style="flex: 1 1 560px; position: relative; overflow: hidden; min-height: 520px"><img class="zoom" src="assets/pexels-3171742.jpg" alt="Birthday toast with candles" style="position: absolute; inset: 0; background: #4A231C; box-sizing: border-box; object-fit: cover; display: block; width: 100%; height: 100%;"></div>
+<div class="reveal" style="flex: 1 1 420px; padding: 64px 48px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 32px">
+<span style="font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; color: #C2B2A6">03 / 04</span>
+<div style="display: flex; flex-direction: column; gap: 20px"><h2 style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(36px, 4vw, 60px); line-height: 1">MILESTONES</h2><p style="margin: 0; color: #C2B2A6; max-width: 420px">Birthdays, bachelorettes, engagements and anniversaries worth toasting properly.</p></div>
+<div style="text-transform: uppercase; font-size: 20px; line-height: 1.5">Birthdays<br>Bachelorettes<br>Anniversaries</div>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap-reverse; min-height: 720px; border-top: 1px solid #4A2723; border-bottom: 1px solid #4A2723">
+<div class="reveal" style="flex: 1 1 420px; padding: 64px 48px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 32px">
+<span style="font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; color: #C2B2A6">04 / 04</span>
+<div style="display: flex; flex-direction: column; gap: 20px"><h2 style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(36px, 4vw, 60px); line-height: 1">VENUE RENTAL</h2><p style="margin: 0; color: #C2B2A6; max-width: 420px">A ready-made speakeasy set for photography, film and brand promotions.</p></div>
+<div style="text-transform: uppercase; font-size: 20px; line-height: 1.5">Photo<br>Film<br>Brand launches</div>
+</div>
+<div style="flex: 1 1 560px; position: relative; overflow: hidden; min-height: 520px"><img class="zoom" src="assets/pexels-5863513.jpg" alt="Empty speakeasy set lit for a shoot" style="position: absolute; inset: 0; background: #2E1412; box-sizing: border-box; object-fit: cover; display: block; width: 100%; height: 100%;"></div>
+</article>
+</section>
+
+<!-- MARQUEE -->
+<div aria-hidden="true" style="overflow: hidden; padding: 28px 0; border-bottom: 1px solid #4A2723">
+<div class="marq" style="display: flex; width: max-content; gap: 48px; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 56px; line-height: 1; white-space: nowrap; color: {{accent}}">
+<span>YOUR NIGHT</span><span>✕</span><span>YOUR GUESTS</span><span>✕</span><span>OUR BAR</span><span>✕</span><span>YOUR NIGHT</span><span>✕</span><span>YOUR GUESTS</span><span>✕</span><span>OUR BAR</span><span>✕</span>
+</div>
+</div>
+
+<!-- STEPS -->
+<section style="padding: 140px 48px">
+<ol style="margin: 0 auto; max-width: 1280px; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 48px">
+<li class="reveal" style="display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 72px; line-height: 1; color: {{accent}}">01</span><strong style="font-weight: 500; text-transform: uppercase; font-size: 22px">Tell us the plan</strong><span style="color: #C2B2A6">Date, group size and occasion — the form takes a minute.</span></li>
+<li class="reveal" style="display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 72px; line-height: 1; color: {{accent}}">02</span><strong style="font-weight: 500; text-transform: uppercase; font-size: 22px">Get your menu</strong><span style="color: #C2B2A6">Our Events Lead follows up with options and pricing.</span></li>
+<li class="reveal" style="display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 72px; line-height: 1; color: {{accent}}">03</span><strong style="font-weight: 500; text-transform: uppercase; font-size: 22px">Raise a glass</strong><span style="color: #C2B2A6">We handle the bar, ingredients, tools and cleanup.</span></li>
+</ol>
+</section>
+
+<!-- INQUIRE -->
+<section id="inquire" style="background: #F3EDE3; color: #160B0B; padding: 120px 48px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 64px">
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 20px">
+<h2 class="reveal" style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(40px, 5vw, 72px); line-height: 1">LET'S PLAN YOUR NIGHT</h2>
+<p style="margin: 0; color: #5A4540; font-size: 20px">Our Events Lead replies within [RESPONSE TIME]. Prefer to talk? Call or text <a href="tel:2127688460" style="color: #160B0B">212.768.8460</a>.</p>
+</div>
+<form style="flex: 1 1 520px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px">
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase">Name<input type="text" name="name" style="background: transparent; border: 0; border-bottom: 1px solid #160B0B; padding: 12px 0; color: #160B0B; font: inherit; font-size: 18px; letter-spacing: 0; text-transform: none; min-height: 48px; box-sizing: border-box"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase">Email<input type="email" name="email" style="background: transparent; border: 0; border-bottom: 1px solid #160B0B; padding: 12px 0; color: #160B0B; font: inherit; font-size: 18px; letter-spacing: 0; text-transform: none; min-height: 48px; box-sizing: border-box"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase">Event type<select name="type" style="background: transparent; border: 0; border-bottom: 1px solid #160B0B; padding: 12px 0; color: #160B0B; font: inherit; font-size: 18px; letter-spacing: 0; text-transform: none; min-height: 48px"><option>Team building</option><option>Social night</option><option>Milestone</option><option>Venue rental</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase">Guests<input type="number" name="guests" min="1" style="background: transparent; border: 0; border-bottom: 1px solid #160B0B; padding: 12px 0; color: #160B0B; font: inherit; font-size: 18px; min-height: 48px; box-sizing: border-box"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase">Preferred date<input type="date" name="date" style="background: transparent; border: 0; border-bottom: 1px solid #160B0B; padding: 12px 0; color: #160B0B; font: inherit; font-size: 18px; min-height: 48px; box-sizing: border-box"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase">Phone (optional)<input type="tel" name="phone" style="background: transparent; border: 0; border-bottom: 1px solid #160B0B; padding: 12px 0; color: #160B0B; font: inherit; font-size: 18px; min-height: 48px; box-sizing: border-box"></label>
+<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 8px; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase">Anything else?<textarea name="notes" rows="3" style="background: transparent; border: 0; border-bottom: 1px solid #160B0B; padding: 12px 0; color: #160B0B; font: inherit; font-size: 18px; letter-spacing: 0; text-transform: none; resize: vertical"></textarea></label>
+<button type="button" style="grid-column: 1 / -1; justify-self: start; background: #160B0B; color: #F3EDE3; border: 0; padding: 18px 36px; font: inherit; font-size: 16px; letter-spacing: 0.14em; text-transform: uppercase; min-height: 48px; cursor: pointer">Send inquiry</button>
+</form>
+</div>
+</section>
+
+<!-- FAQ -->
+<section style="max-width: 960px; margin: 0 auto; padding: 120px 48px">
+<h2 class="reveal" style="margin: 0 0 32px; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(36px, 4vw, 56px); line-height: 1">QUESTIONS</h2>
+<details style="border-top: 1px solid #4A2723; padding: 24px 0"><summary style="cursor: pointer; font-size: 22px; text-transform: uppercase">How many guests can you host?</summary><p style="margin: 12px 0 0; color: #C2B2A6">[YOUR ANSWER — capacity for each room]</p></details>
+<details style="border-top: 1px solid #4A2723; padding: 24px 0"><summary style="cursor: pointer; font-size: 22px; text-transform: uppercase">Does anyone need experience?</summary><p style="margin: 12px 0 0; color: #C2B2A6">No. Every event is built for beginners, and our bartenders guide each step.</p></details>
+<details style="border-top: 1px solid #4A2723; padding: 24px 0"><summary style="cursor: pointer; font-size: 22px; text-transform: uppercase">What does an event cost?</summary><p style="margin: 12px 0 0; color: #C2B2A6">[YOUR ANSWER — starting price or how pricing works]</p></details>
+<details style="border-top: 1px solid #4A2723; border-bottom: 1px solid #4A2723; padding: 24px 0"><summary style="cursor: pointer; font-size: 22px; text-transform: uppercase">Can we bring food?</summary><p style="margin: 12px 0 0; color: #C2B2A6">[YOUR ANSWER]</p></details>
+</section>
+
+<!-- FOOTER -->
+<footer style="padding: 80px 48px 40px; display: flex; flex-direction: column; gap: 64px; border-top: 1px solid #4A2723">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; text-transform: uppercase; font-size: 17px; line-height: 1.6">
+<div>66 West 39th Street<br>New York, NY<br>Steps from Bryant Park</div>
+<div>Call or text<br><a href="tel:2127688460">212.768.8460</a></div>
+<nav aria-label="Footer" style="display: flex; flex-direction: column"><a href="Story.dc.html">Story</a><a href="Classes.dc.html">Workshops</a><a href="Calendar.dc.html">Calendar</a><a href="Events.dc.html">Private events</a><a href="#">Gift cards</a></nav>
+<nav aria-label="Social" style="display: flex; flex-direction: column; text-align: right"><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">YouTube</a></nav>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px"><img src="assets/logo-cream.png" alt="Mixology New York" style="height: 200px; width: auto; display: block"><img src="assets/mark-cream.png" alt="" aria-hidden="true" style="height: 120px; width: auto; display: block; opacity: 0.35"></div>
+<p style="margin: 0; color: #C2B2A6; font-size: 14px">© 2001–2026 New York Mixology™ · Formerly New York Bartending School®</p>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#E8C98A","options":["#E8C98A","#D7E0A8","#E9A68C","#F3EDE3"]},"$preview":{"width":1440,"height":6200}}'>
+class Component extends DCLogic {
+  startLenis() {
+    try {
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (window.Lenis && !reduce) this.lenis = new window.Lenis({ autoRaf: true, anchors: true, lerp: 0.08 });
+    } catch (e) {}
+  }
+  componentDidMount() { this.startLenis(); }
+  componentWillUnmount() { if (this.lenis) this.lenis.destroy(); }
+  renderVals() {
+    return { accent: this.props.accent ?? '#E8C98A' };
+  }
+}
+</script>
+</body>
+</html>

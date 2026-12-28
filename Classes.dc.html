@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<title>New York Mixology — Workshops</title>
+<script src="./dc-runtime.js"></script>
+<script src="assets/lenis.min.js"></script>
+<link rel="stylesheet" href="./theme.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800;900&amp;family=Azeret+Mono:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#160B0B}
+html.lenis,html.lenis body{height:auto}.lenis:not(.lenis-autoToggle).lenis-stopped{overflow:clip}.lenis [data-lenis-prevent],.lenis [data-lenis-prevent-horizontal]{overscroll-behavior:contain}.lenis.lenis-smooth iframe{pointer-events:none}
+a{color:#F3EDE3}a:hover{color:#E8C98A}
+html,body,*{cursor:url(assets/cursor-shaker.png) 12 10,auto}
+a,a *,button,button *,summary,label,select,[role=button]{cursor:url(assets/cursor-shaker-pour.png) 7 16,pointer!important}
+input,textarea{cursor:text!important}
+.mnav{display:none;position:relative}
+.mnav>summary{list-style:none;cursor:pointer;border:1px solid #F3EDE3;padding:10px 16px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;gap:10px}
+.mnav>summary::-webkit-details-marker{display:none}
+.mnav[open]>summary{background:#F3EDE3;color:#160B0B}
+.mnav>div{position:absolute;right:0;top:calc(100% + 8px);z-index:60;width:min(300px,86vw);background:#160B0B;border:1px solid #4A2723;padding:12px 0;display:flex;flex-direction:column}
+.mnav>div a{text-decoration:none;padding:14px 20px;font-size:15px;letter-spacing:.14em;text-transform:uppercase}
+@media (max-width:1100px){
+ nav[aria-label="Main"]{gap:18px!important}
+ [style*="padding"][style*=" 48px"]{padding-left:32px!important;padding-right:32px!important}
+ a[aria-label^="Next up"]{margin-left:-32px!important;margin-right:-32px!important}
+ [style*="margin: 0px -48px"]{margin-left:-32px!important;margin-right:-32px!important}
+}
+@media (max-width:900px){
+ .mnav{display:block}
+ nav[aria-label="Main"]>a:not(:last-child){display:none!important}
+ header{align-items:center!important}
+ header img[alt="Mixology New York"]{height:60px!important}
+ [style*="repeat(12, minmax(0px, 1fr))"]{grid-template-columns:1fr!important}
+ [style*="repeat(12, minmax(0px, 1fr))"]>*{grid-column:auto!important}
+ article[style*="min-height: 720px"]{min-height:0!important}
+ [style*="min-height: 520px"]{min-height:340px!important}
+ [style*="position: sticky; top: 48px; height: 680px"]{position:relative!important;top:auto!important;height:420px!important}
+}
+@media (max-width:640px){
+ [style*="padding"][style*=" 48px"]{padding-left:20px!important;padding-right:20px!important}
+ [style*="margin: 0px -48px"]{margin-left:-20px!important;margin-right:-20px!important}
+ a[aria-label^="Next up"]{margin-left:-20px!important;margin-right:-20px!important;overflow:hidden}
+ a[aria-label^="Next up"] svg{width:300%!important;margin-left:-100%}
+ nav[aria-label="Main"]>a:last-child{padding:10px 14px!important;font-size:13px}
+ h1[style*="space-between"],h2[style*="space-between"]{font-size:12.5vw!important}
+ [style*="grid-template-columns: repeat(3, minmax(0px, 1fr))"]{grid-template-columns:1fr!important;gap:12px!important}
+ [style*="grid-template-columns: repeat(3, minmax(0px, 1fr))"]>*{text-align:left!important;align-self:start!important}
+ [style*="grid-template-columns: repeat(3, minmax(0px, 1fr))"]>div:empty{display:none}
+ article[style*="position: sticky; top: 0px; height: 860px"]{height:100svh!important;min-height:560px}
+ img[alt="Mixology New York"][style*="height: 200px"]{height:110px!important}
+ img[style*="height: 120px"][style*="opacity: 0.35"]{height:70px!important}
+ .marq{font-size:36px!important}
+ [style*="font-size: 56px; line-height: 1; white-space: nowrap"]{font-size:36px!important}
+ .wcard.l,.wcard.r{align-self:center!important}
+ .wcard img{flex-basis:100%!important;width:100%!important;height:200px!important}
+ [style*="font-size: clamp(80px, 16.5vw, 250px)"]{font-size:18vw!important}
+ section[style*="height: 100svh"][style*="min-height: 620px"]{min-height:560px!important}
+ details summary{font-size:17px!important}
+ footer [style*="font-size: 17px"]{font-size:14px!important}
+ [style*="padding: 64px 48px"]{padding:40px 20px!important}
+ [style*="padding: 160px 48px"],[style*="padding: 140px 48px"],[style*="padding: 120px 48px"]{padding-top:80px!important;padding-bottom:80px!important}
+}
+
+@keyframes nym-rise{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:none}}
+@keyframes nym-zoom{from{transform:scale(1.18)}to{transform:scale(1)}}
+@keyframes nym-marq{to{transform:translateX(-50%)}}
+.reveal{animation:nym-rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+.zoom{animation:nym-zoom linear both;animation-timeline:view();animation-range:entry 0% exit 0%}
+.marq{animation:nym-marq 38s linear infinite}
+@supports not (animation-timeline:view()){.reveal,.zoom{animation:none}}
+@media (prefers-reduced-motion:reduce){.reveal,.zoom,.marq{animation:none}}
+@keyframes nym-card-l{from{opacity:0;transform:translate(-35%,140px) rotate(-20deg)}to{opacity:1;transform:rotate(-3deg)}}
+@keyframes nym-card-r{from{opacity:0;transform:translate(35%,140px) rotate(20deg)}to{opacity:1;transform:rotate(3deg)}}
+@keyframes nym-spin{from{transform:rotateX(10deg) rotateY(0deg)}to{transform:rotateX(10deg) rotateY(360deg)}}
+.wcard.l{align-self:flex-start;transform:rotate(-3deg);animation:nym-card-l linear both;animation-timeline:view();animation-range:entry 0% cover 38%}
+.wcard.r{align-self:flex-end;transform:rotate(3deg);animation:nym-card-r linear both;animation-timeline:view();animation-range:entry 0% cover 38%}
+.spin{animation:nym-spin 16s linear infinite}
+@supports not (animation-timeline:view()){.wcard.l,.wcard.r{animation:none}}
+@media (prefers-reduced-motion:reduce){.wcard.l,.wcard.r,.spin{animation:none}}
+</style>
+</helmet>
+<div style="background: #160B0B; color: #F3EDE3; font-family: 'Azeret Mono', ui-monospace, monospace; font-size: 15px; line-height: 1.5">
+<section style="position: relative; height: 100svh; min-height: 620px; max-height: 900px; overflow: hidden">
+<div class="zoom" style="position: absolute; inset: 0; background: #2E1412"><video src="assets/workshops.mp4" autoplay="" muted="" loop="" playsinline="" aria-hidden="true" style="width: 100%; height: 100%; object-fit: cover; display: block"></video></div>
+<div style="position: absolute; inset: 0; background: rgba(22,8,8,0.4)"></div>
+<div style="position: relative; height: 100%; box-sizing: border-box; padding: 28px 48px 40px; display: flex; flex-direction: column; justify-content: space-between">
+<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 24px; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase">
+<a href="Main.dc.html" aria-label="New York Mixology home" style="display: block"><img src="assets/logo-cream.png" alt="Mixology New York" style="height: 84px; width: auto; display: block"></a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px">
+<details class="mnav"><summary aria-label="Menu">Menu <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7h18M3 12h18M3 17h18"></path></svg></summary><div><a href="Main.dc.html">Home</a><a href="Story.dc.html">Story</a><a href="Classes.dc.html">Workshops</a><a href="Calendar.dc.html">Calendar</a><a href="Events.dc.html">Private Events</a></div></details>
+<a href="Story.dc.html" style="text-decoration: none">Story</a>
+<a href="Classes.dc.html" aria-current="page" style="text-decoration: none; color: {{accent}}">Workshops</a>
+<a href="Calendar.dc.html" style="text-decoration: none">Calendar</a>
+<a href="Events.dc.html" style="text-decoration: none">Private Events</a>
+<a href="Calendar.dc.html" style="text-decoration: none; border: 1px solid #F3EDE3; padding: 10px 20px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Book a workshop</a>
+</nav>
+</header>
+<a href="Calendar.dc.html" aria-label="Next up: New Year’s Eve Speakeasy Night, Thursday December 31, 9 PM to 1 AM. Get tickets." style="display: block; margin: 0 -48px; text-decoration: none"><svg viewBox="0 0 1440 220" aria-hidden="true" style="display: block; width: 100%; height: auto; overflow: visible"><path id="nym-ribbon" d="M -60 45 H 300 A 40 40 0 0 1 340 85 V 135 A 40 40 0 0 0 380 175 H 680 A 40 40 0 0 0 720 135 V 85 A 40 40 0 0 1 760 45 H 1060 A 40 40 0 0 1 1100 85 V 135 A 40 40 0 0 0 1140 175 H 1500" fill="none" stroke="{{accent}}" stroke-width="50"></path><text font-family="Epilogue, sans-serif" font-weight="800" font-size="20" letter-spacing="1" fill="#160B0B" dy="7" textLength="5750" lengthAdjust="spacing"><textPath href="#nym-ribbon" startOffset="0">NEXT UP ✦ NEW YEAR’S EVE SPEAKEASY NIGHT ✦ DEC 31 · 9 PM – 1 AM ✦ GET TICKETS → ✦ NEXT UP ✦ NEW YEAR’S EVE SPEAKEASY NIGHT ✦ DEC 31 · 9 PM – 1 AM ✦ GET TICKETS → ✦ NEXT UP ✦ NEW YEAR’S EVE SPEAKEASY NIGHT ✦ DEC 31 · 9 PM – 1 AM ✦ GET TICKETS → ✦ NEXT UP ✦ NEW YEAR’S EVE SPEAKEASY NIGHT ✦ DEC 31 · 9 PM – 1 AM ✦ GET TICKETS → ✦ NEXT UP ✦ NEW YEAR’S EVE SPEAKEASY NIGHT ✦ DEC 31 · 9 PM – 1 AM ✦ GET TICKETS → ✦ <animate attributeName="startOffset" from="0" to="-1150" dur="24s" repeatCount="indefinite"></animate></textPath></text></svg></a>
+<div style="display: flex; flex-direction: column; gap: 32px">
+<h1 style="margin: 0; display: flex; justify-content: space-between; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: min(150px, 10.2vw, 15svh); line-height: 1"><span>W</span><span>O</span><span>R</span><span>K</span><span>S</span><span>H</span><span>O</span><span>P</span><span>S</span></h1>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; font-size: clamp(16px, 2vw, 26px); text-transform: uppercase; line-height: 1.45">
+<div></div>
+<div style="text-align: center; align-self: end"><a href="Calendar.dc.html" style="text-decoration: none; font-size: 16px; letter-spacing: 0.14em; background: #F3EDE3; color: #160B0B; padding: 16px 28px; display: inline-block">See dates</a></div>
+<div style="text-align: right"></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="list" style="padding: 140px 0 0">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 48px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<p style="margin: 0; max-width: 520px; color: #C2B2A6; text-transform: uppercase; letter-spacing: 0.14em; font-size: 15px">{{catNote}}</p>
+<div role="group" aria-label="Workshop type" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{cats}}" as="t" hint-placeholder-count="2">
+<button type="button" aria-pressed="{{t.pressed}}" onClick="{{t.pick}}" style="background: {{t.bg}}; color: {{t.fg}}; border: 1px solid #F3EDE3; padding: 12px 22px; min-height: 44px; font: inherit; font-size: 15px; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer">{{t.label}}</button>
+</sc-for>
+</div>
+</div>
+<div style="position: relative; margin-top: 48px">
+<div aria-hidden="true" style="position: sticky; top: 0; height: 100svh; max-height: 960px; min-height: 620px; overflow: hidden; display: flex; align-items: center; justify-content: center">
+<div style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(80px, 16.5vw, 250px); line-height: 0.85; letter-spacing: -0.02em; white-space: nowrap; color: {{accent}}">WORKSHOP</div>
+<div style="position: relative; width: min(58vw, 780px); aspect-ratio: 1400 / 693; perspective: 1600px">
+<div class="spin" style="position: absolute; inset: 0; transform-style: preserve-3d"><img src="assets/nym-silver.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: auto; display: block; transform: translateZ(-10px); filter: brightness(0.35)"><img src="assets/nym-silver.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: auto; display: block; transform: translateZ(-7.5px); filter: brightness(0.45)"><img src="assets/nym-silver.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: auto; display: block; transform: translateZ(-5px); filter: brightness(0.55)"><img src="assets/nym-silver.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: auto; display: block; transform: translateZ(-2.5px); filter: brightness(0.65)"><img src="assets/nym-silver.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: auto; display: block; transform: translateZ(0px); filter: brightness(0.75)"><img src="assets/nym-silver.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: auto; display: block; transform: translateZ(2.5px); filter: brightness(0.85)"><img src="assets/nym-silver.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: auto; display: block; transform: translateZ(5px); filter: brightness(0.92)"><img src="assets/nym-silver.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: auto; display: block; transform: translateZ(7.5px); filter: brightness(1)"></div>
+</div>
+</div>
+<div style="position: relative; margin-top: calc(-1 * min(max(100svh, 620px), 960px)); padding: 22svh 48px 180px; display: flex; flex-direction: column; max-width: 1280px; margin-left: auto; margin-right: auto">
+<sc-for list="{{cards}}" as="w" hint-placeholder-count="10">
+<article class="wcard {{w.side}}" style="width: min(640px, 100%); margin-top: -40px; background: #F3EDE3; color: #160B0B; border-radius: 36px; padding: 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 28px; box-shadow: 0 30px 60px rgba(0,0,0,0.35)">
+<img src="{{w.img}}" alt="{{w.name}}" style="flex: 0 0 200px; width: 200px; height: 240px; object-fit: cover; border-radius: 22px; display: block; background: #3A1A18">
+<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #6B4A42">{{w.kicker}}</span>
+<h3 style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.05; text-transform: uppercase">{{w.name}}</h3>
+<p style="margin: 0; color: #4A3530; font-size: 16px; line-height: 1.45">{{w.desc}}</p>
+<span style="font-size: 14px; text-transform: uppercase; letter-spacing: 0.04em; line-height: 1.5; color: #160B0B">{{w.drinks}}</span>
+<div style="margin-top: auto; padding-top: 8px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
+<span style="font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 24px">{{w.price}}</span>
+<a href="Calendar.dc.html" style="text-decoration: none; background: #160B0B; color: #F3EDE3; padding: 12px 20px; border-radius: 999px; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase">{{w.cta}}</a>
+</div>
+</div>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section aria-label="Ways to book" style="padding: 0 48px 140px">
+<div style="max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px">
+<article class="reveal" style="border: 1px solid #4A2723; padding: 48px; display: flex; flex-direction: column; gap: 24px">
+<span style="font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: #C2B2A6">Individual sessions</span>
+<h2 style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(32px, 3.4vw, 48px); line-height: 1; ">PICK YOUR PATH</h2>
+<p style="margin: 0; color: #C2B2A6">Choose only the topics you’re curious about and book each workshop on its own.</p>
+<p style="margin: 0; font-size: 22px; text-transform: uppercase">$150 per workshop</p>
+<a href="Calendar.dc.html" style="margin-top: auto; align-self: flex-start; text-decoration: none; border: 1px solid #F3EDE3; padding: 16px 28px; letter-spacing: 0.14em; font-size: 15px; text-transform: uppercase">Book a workshop</a>
+</article>
+<article class="reveal" style="background: {{accent}}; color: #160B0B; padding: 48px; display: flex; flex-direction: column; gap: 24px">
+<span style="font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase">Full immersive experience · Save 50%</span>
+<h2 style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(32px, 3.4vw, 48px); line-height: 1; ">THE FULL LINEUP</h2>
+<p style="margin: 0">All ten masterclass workshops, scheduled at your own convenience — plus a frame-ready New York Mixology Masterclass Credential.</p>
+<p style="margin: 0; font-size: 22px; text-transform: uppercase">$750 for all 10 <span style="font-size: 16px; text-decoration: line-through; opacity: 0.6">$1,500</span></p>
+<a href="Calendar.dc.html" style="margin-top: auto; align-self: flex-start; text-decoration: none; background: #160B0B; color: #F3EDE3; padding: 16px 28px; letter-spacing: 0.14em; font-size: 15px; text-transform: uppercase">Book the full lineup</a>
+</article>
+</div>
+</section>
+<div aria-hidden="true" style="overflow: hidden; padding: 28px 0; border-top: 1px solid #4A2723; border-bottom: 1px solid #4A2723">
+<div class="marq" style="display: flex; width: max-content; gap: 48px; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 56px; line-height: 1; white-space: nowrap; color: {{accent}}"><span>SHAKE</span><span>✕</span><span>STIR</span><span>✕</span><span>STRAIN</span><span>✕</span><span>TASTE</span><span>✕</span><span>SHAKE</span><span>✕</span><span>STIR</span><span>✕</span><span>STRAIN</span><span>✕</span><span>TASTE</span><span>✕</span></div>
+</div>
+<section aria-label="What happens in a class" style="display: flex; flex-wrap: wrap; padding: 140px 48px; gap: 64px; max-width: 1376px; margin: 0 auto">
+<div style="flex: 1 1 480px; position: relative">
+<div style="position: sticky; top: 48px; height: 680px; overflow: hidden"><img class="zoom" src="assets/pexels-7494025.jpg" alt="Guests stirring at their stations" style="background: #3B1C17; box-sizing: border-box; width: 100%; height: 100%; object-fit: cover; display: block;"></div>
+</div>
+<div style="flex: 1 1 420px; display: flex; flex-direction: column">
+<h2 class="reveal" style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(40px, 5vw, 72px); line-height: 1; margin-bottom: 48px">HOW A CLASS GOES</h2>
+<div class="reveal" style="padding: 48px 0; border-top: 1px solid #4A2723; display: flex; flex-direction: column; gap: 12px; min-height: 220px; box-sizing: border-box">
+<span style="font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 72px; line-height: 1; color: {{accent}}">01</span>
+<strong style="font-weight: 500; text-transform: uppercase; font-size: 24px">Get your station</strong>
+<span style="color: #C2B2A6">Everyone receives their own bar tools, apron and personal cocktail station.</span>
+</div>
+<div class="reveal" style="padding: 48px 0; border-top: 1px solid #4A2723; display: flex; flex-direction: column; gap: 12px; min-height: 220px; box-sizing: border-box">
+<span style="font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 72px; line-height: 1; color: {{accent}}">02</span>
+<strong style="font-weight: 500; text-transform: uppercase; font-size: 24px">Watch the technique</strong>
+<span style="color: #C2B2A6">Your instructor demonstrates each method and the science behind it.</span>
+</div>
+<div class="reveal" style="padding: 48px 0; border-top: 1px solid #4A2723; display: flex; flex-direction: column; gap: 12px; min-height: 220px; box-sizing: border-box">
+<span style="font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 72px; line-height: 1; color: {{accent}}">03</span>
+<strong style="font-weight: 500; text-transform: uppercase; font-size: 24px">Make it yourself</strong>
+<span style="color: #C2B2A6">Build, shake and stir every drink behind a real bar setup.</span>
+</div>
+<div class="reveal" style="padding: 48px 0; border-top: 1px solid #4A2723; display: flex; flex-direction: column; gap: 12px; min-height: 220px; box-sizing: border-box">
+<span style="font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: 72px; line-height: 1; color: {{accent}}">04</span>
+<strong style="font-weight: 500; text-transform: uppercase; font-size: 24px">Taste &amp; balance</strong>
+<span style="color: #C2B2A6">Sip, compare and adjust — that’s how you train your palate.</span>
+</div>
+</div>
+</section>
+
+
+<section style="max-width: 960px; margin: 0 auto; padding: 120px 48px">
+<h2 class="reveal" style="margin: 0; font-family: 'Epilogue', sans-serif; font-weight: 800; font-size: clamp(36px, 4vw, 56px); line-height: 1; margin-bottom: 32px">QUESTIONS</h2><details style="border-top: 1px solid #4A2723; padding: 24px 0"><summary style="cursor: pointer; font-size: 22px; text-transform: uppercase">Do I need any prior experience?</summary><p style="margin: 12px 0 0; color: #C2B2A6">Not at all. The workshops are designed for complete beginners and passionate hobbyists alike — everyone from a novice to a serious enthusiast walks away with sharper skills.</p></details>
+<details style="border-top: 1px solid #4A2723; padding: 24px 0"><summary style="cursor: pointer; font-size: 22px; text-transform: uppercase">Individual sessions or the full lineup?</summary><p style="margin: 12px 0 0; color: #C2B2A6">Individual sessions let you pick specific topics and tailor the journey to your interests. The full immersive experience includes the entire ten-workshop masterclass lineup at 50% off, and you can still schedule each session at your convenience.</p></details>
+<details style="border-top: 1px solid #4A2723; padding: 24px 0"><summary style="cursor: pointer; font-size: 22px; text-transform: uppercase">Do I need to prepare anything?</summary><p style="margin: 12px 0 0; color: #C2B2A6">Just bring your enthusiasm. Wear comfortable, closed-toe shoes — you’ll be standing and moving behind a real bar. Everyone receives their own bar tools, apron and personal cocktail station.</p></details>
+<details style="border-top: 1px solid #4A2723; padding: 24px 0"><summary style="cursor: pointer; font-size: 22px; text-transform: uppercase">Do I receive a certificate or license?</summary><p style="margin: 12px 0 0; color: #C2B2A6">You’ll receive a frame-ready New York Mixology Masterclass Credential to celebrate your new skills. It’s a commemorative certificate for a recreational lifestyle workshop, not a professional employment qualification.<br><br>Good to know: there’s no universal U.S. “bartending license.” Many states and cities instead require an Alcohol Awareness Permit or Responsible Beverage Service (RBS) certification, usually available through a short online course for around $25.</p></details>
+<details style="border-top: 1px solid #4A2723; padding: 24px 0"><summary style="cursor: pointer; font-size: 22px; text-transform: uppercase">Do you offer job placement?</summary><p style="margin: 12px 0 0; color: #C2B2A6">No. We don’t provide career placement or employment agency services — bars hire for real-world skill, personality and genuine passion.</p></details>
+<details style="border-top: 1px solid #4A2723; padding: 24px 0"><summary style="cursor: pointer; font-size: 22px; text-transform: uppercase">How long have you been in business?</summary><p style="margin: 12px 0 0; color: #C2B2A6">Our roots run deep as the foundation of the New York Bartending School®, with decades of hospitality experience spanning craft mixology, sommelier service and bar ownership. Today we’re a premium recreational workshop space for hands-on, lifestyle-focused skill-building.</p></details>
+<details style="border-top: 1px solid #4A2723; border-bottom: 1px solid #4A2723; padding: 24px 0"><summary style="cursor: pointer; font-size: 22px; text-transform: uppercase">Can I bring a group?</summary><p style="margin: 12px 0 0; color: #C2B2A6">Yes — for groups, see <a href="Events.dc.html">private events</a>.</p></details>
+
+</section>
+<footer style="padding: 80px 48px 40px; display: flex; flex-direction: column; gap: 64px; border-top: 1px solid #4A2723">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; text-transform: uppercase; font-size: 17px; line-height: 1.6">
+<div>66 West 39th Street<br>New York, NY<br>Steps from Bryant Park</div>
+<div>Call or text<br><a href="tel:2127688460">212.768.8460</a></div>
+<nav aria-label="Footer" style="display: flex; flex-direction: column"><a href="Story.dc.html">Story</a><a href="Classes.dc.html">Workshops</a><a href="Calendar.dc.html">Calendar</a><a href="Events.dc.html">Private events</a><a href="#">Gift cards</a></nav>
+<nav aria-label="Social" style="display: flex; flex-direction: column; text-align: right"><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">YouTube</a></nav>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px"><img src="assets/logo-cream.png" alt="Mixology New York" style="height: 200px; width: auto; display: block"><img src="assets/mark-cream.png" alt="" aria-hidden="true" style="height: 120px; width: auto; display: block; opacity: 0.35"></div>
+<p style="margin: 0; color: #C2B2A6; font-size: 14px">© 2001–2026 New York Mixology™ · Formerly New York Bartending School®</p>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#E8C98A","options":["#E8C98A","#D7E0A8","#E9A68C","#F3EDE3"]},"$preview":{"width":1440,"height":8200}}'>
+class Component extends DCLogic {
+  startLenis() {
+    try {
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (window.Lenis && !reduce) this.lenis = new window.Lenis({ autoRaf: true, anchors: true, lerp: 0.08 });
+    } catch (e) {}
+  }
+  componentDidMount() { this.startLenis(); }
+  componentWillUnmount() { if (this.lenis) this.lenis.destroy(); }
+  constructor(props) { super(props); this.state = { cat: 'core' }; }
+  renderVals() {
+    const WORKSHOPS = [{"n": "01", "name": "Tools, Mechanics & Cocktails", "tags": "Shaking · Stirring · Rolling · Straining · Free-pour · Jigger", "desc": "Step behind a fully equipped bar and learn the science behind the core mixing methods — shaking, stirring, rolling, proper straining, free-pouring and jigger technique — while you build your recipe repertoire.", "drinks": "Bay Breeze · Dark ’n Stormy · Negroni · Martini · Manhattan · Old Fashioned", "img": "assets/pexels-4485382.jpg"}, {"n": "02", "name": "Vodka, Gin & Tequila", "tags": "London Dry · Old Tom · Plymouth · Tequila · Mezcal", "desc": "Trace the global journey of fermentation and distillation: the neutral canvas of premium vodka, the botanical world of historical gin styles, and the earthy terroir of artisanal tequila and mezcal from Jalisco.", "drinks": "Cucumber Gimlet · Negroni riffs · Last Word · Espresso Martini · Paloma · Cantarito · Spicy Margarita", "img": "assets/pexels-7259028.jpg"}, {"n": "03", "name": "Rum & the Sour Family", "tags": "Rum · Rhum Agricole · Emulsion · Aeration", "desc": "Explore rum and rhum agricole, then take apart the sour family — the precise balance of spirit, sweet and citrus behind some of the world’s most iconic drinks — while you master emulsion and aeration.", "drinks": "Daiquiri · Pisco Sour · Whiskey Sour · Amaretto Sour · New York Sour", "img": "assets/pexels-1304542.jpg"}, {"n": "04", "name": "Sugarcane Continued", "tags": "Flavor pairing · Cocktail lore · Dilution · Balance", "desc": "An advanced session on sugarcane spirits: complex flavor pairings, legendary cocktail lore and exotic ingredients, with a focus on precise dilution and structural balance.", "drinks": "Hemingway Daiquiri · Old Cuban · Ti’ Punch · Mai Tai", "img": "assets/pexels-4762719.jpg"}, {"n": "05", "name": "Whiskey Around the World", "tags": "Bourbon · Rye · Scotch · Irish · Japanese", "desc": "Discover the heritage, production laws and flavor profiles of the world’s whiskies. Go beyond tasting with the chemistry of peat smoke, custom spirit infusions and your own artisan tea bitters.", "drinks": "Tasting & profile mapping · Custom infusions · Tea bitters", "img": "assets/pexels-757340.jpg"}, {"n": "06", "name": "Whiskey Cocktails", "tags": "Spirit-forward · Stirring · Fat-washing", "desc": "Turn whiskey knowledge into structural mastery with tavern and modern craft classics — from the nuances of a flawless stirred Manhattan to the culinary secrets of fat-washing.", "drinks": "Manhattan · Bacon Fat-Washed Old Fashioned · Paper Plane · Penicillin · Sazerac · Corpse Reviver", "img": "assets/pexels-29707925.jpg"}, {"n": "07", "name": "Mixology Sensory Foundations", "tags": "Sweet · Sour · Bitter · Salty · Umami", "desc": "Unlock your palate by learning to identify and balance the five core tastes. Prepare custom syrups, acid-adjusted “super juices,” rapid infusions, smooth milk-washing and elegant culinary foams.", "drinks": "House syrups · Super juices · Rapid infusions · Milk washing · Culinary foams", "img": "assets/pexels-3769137.jpg"}, {"n": "08", "name": "Garnish, Muddled & Tiki Classics", "tags": "Garnish · Muddling · Tiki", "desc": "Learn high-impact garnish and presentation, then the delicate physics of muddling — maximum essential oils, no bitter tannins — before diving into the layered, tropical world of tiki.", "drinks": "Mojito · Mint Julep · Mai Tai · Piña Colada · Jungle Bird · Porn Star Martini", "img": "assets/pexels-15208980.jpg"}, {"n": "09", "name": "The Artisan Brew & Wine Essentials", "tags": "Beer styles · Grape varieties · Wine regions · Service", "desc": "Navigate core international beer styles, prominent grape varieties and wine regions, storage and service temperatures — then bring wine and beer into your cocktails.", "drinks": "Aperol Spritz · French 75", "img": "assets/pexels-16845303.jpg"}, {"n": "10", "name": "The Grand Finale", "tags": "Showcase", "desc": "A lively, high-energy collaborative showcase where you put your new skills, mechanical precision and flavor-mapping knowledge to the ultimate test.", "drinks": "Your best work, together", "img": "assets/pexels-3171736.jpg"}];
+    const SPECIALS = [
+        { date: 'Sat · Nov 28', name: 'Friendsgiving Fall Cocktails', desc: 'Apple, pear and spice: batchable fall drinks for the holiday table.', time: '7:00 – 9:30 PM', seats: 'Sold out', price: '$85', cta: 'Waitlist', alt: 'Fall cocktails with apple and cinnamon', img: 'assets/pexels-5310101.jpg' },
+        { date: 'Sun · Dec 13', name: 'Holiday Punch & Eggnog', desc: 'Big-format punches and a from-scratch eggnog for holiday hosting.', time: '7:00 – 9:30 PM', seats: '6 spots left', price: '$85', cta: 'Book', alt: 'A punch bowl with citrus wheels', img: 'assets/pexels-29849795.jpg' },
+        { date: 'Thu · Dec 31', name: 'New Year’s Eve Speakeasy Night', desc: 'Guided champagne cocktails, a midnight toast and the speakeasy to yourselves.', time: '9:00 PM – 1:00 AM', seats: '11 spots left', price: '$125', cta: 'Book', alt: 'Champagne coupes and sparklers', img: 'assets/pexels-3403512.jpg' },
+        { date: 'Sat · Jan 16', name: 'Winter Warmers', desc: 'Hot toddies, mulled wine and spiced rum drinks for the cold months.', time: '7:00 – 9:30 PM', seats: '10 spots left', price: '$85', cta: 'Book', alt: 'Steaming hot toddy', img: 'assets/pexels-6099159.jpg' }
+      ];
+    return { accent: this.props.accent ?? '#E8C98A',
+      cats: [['core', 'Masterclass (10)'], ['special', 'Special workshops']].map(([k, label]) => ({ label, pressed: this.state.cat === k ? 'true' : 'false', bg: this.state.cat === k ? '#F3EDE3' : 'transparent', fg: this.state.cat === k ? '#160B0B' : '#F3EDE3', pick: () => this.setState({ cat: k }) })),
+            catNote: this.state.cat === 'core' ? 'The 10-workshop masterclass · $150 each or $750 for all ten' : 'One-night workshops for holidays, seasons and limited themes',
+      cards: (this.state.cat === 'core'
+        ? WORKSHOPS.map((w, i) => ({ ...w, side: i % 2 ? 'r' : 'l', kicker: 'Workshop ' + w.n + ' · ' + w.tags, price: '$150', cta: 'Book' }))
+        : SPECIALS.map((w, i) => ({ ...w, side: i % 2 ? 'r' : 'l', kicker: '✦ ' + w.date + ' · ' + w.time + ' · ' + w.seats, drinks: '', cta: w.cta }))) };
+  }
+}
+</script>
+</body>
+</html>
